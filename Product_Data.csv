@@ -1,0 +1,5001 @@
+ProductID,Category,SubCategory,Price
+1,Furniture,Table,61416
+2,Furniture,TV,6907
+3,Clothing,Washing Machine,37210
+4,Clothing,Mobile,62312
+5,Furniture,Table,38447
+6,Appliances,Chair,35283
+7,Clothing,Laptop,25855
+8,Furniture,Chair,44991
+9,Electronics,Mobile,42158
+10,Appliances,Table,58813
+11,Clothing,Chair,64917
+12,Appliances,Mobile,12140
+13,Furniture,TV,12177
+14,Electronics,Shirt,49106
+15,Electronics,Chair,58009
+16,Furniture,Shirt,32396
+17,Appliances,Laptop,50352
+18,Clothing,TV,65228
+19,Furniture,Chair,23367
+20,Appliances,Chair,58052
+21,Furniture,Chair,64039
+22,Electronics,Mobile,3769
+23,Clothing,Table,79895
+24,Furniture,Washing Machine,52828
+25,Electronics,Mobile,58759
+26,Furniture,TV,14797
+27,Electronics,Shirt,16219
+28,Electronics,Washing Machine,13311
+29,Clothing,Shirt,63441
+30,Electronics,TV,29385
+31,Clothing,Washing Machine,34763
+32,Clothing,Chair,67126
+33,Electronics,TV,58012
+34,Electronics,Laptop,58584
+35,Clothing,Washing Machine,61897
+36,Furniture,TV,25237
+37,Furniture,TV,42067
+38,Furniture,Washing Machine,50379
+39,Appliances,Chair,45244
+40,Electronics,Laptop,45245
+41,Clothing,Shirt,46358
+42,Appliances,Chair,30243
+43,Electronics,Shirt,31774
+44,Clothing,Washing Machine,75319
+45,Electronics,TV,56029
+46,Furniture,Mobile,43194
+47,Appliances,Shirt,4266
+48,Clothing,TV,17037
+49,Electronics,Shirt,53929
+50,Clothing,Shirt,50859
+51,Clothing,Washing Machine,3115
+52,Clothing,Mobile,71355
+53,Furniture,Table,36157
+54,Clothing,Laptop,9400
+55,Appliances,TV,16355
+56,Appliances,Shirt,13310
+57,Electronics,Shirt,39270
+58,Electronics,Table,41433
+59,Clothing,Chair,52809
+60,Furniture,Washing Machine,12741
+61,Appliances,Table,62610
+62,Clothing,Laptop,25031
+63,Appliances,Mobile,60209
+64,Electronics,Mobile,27658
+65,Furniture,Chair,4145
+66,Appliances,Shirt,35389
+67,Electronics,Chair,36209
+68,Appliances,Washing Machine,20764
+69,Clothing,Shirt,76539
+70,Appliances,Table,49836
+71,Appliances,Washing Machine,19889
+72,Clothing,Mobile,66765
+73,Furniture,Mobile,12767
+74,Furniture,TV,66602
+75,Clothing,Table,64124
+76,Furniture,Washing Machine,1811
+77,Furniture,Shirt,21322
+78,Clothing,Chair,77651
+79,Appliances,Table,8236
+80,Furniture,TV,78328
+81,Electronics,Chair,14698
+82,Electronics,Shirt,66659
+83,Clothing,Table,40884
+84,Electronics,Chair,74725
+85,Electronics,Laptop,39333
+86,Clothing,Mobile,74450
+87,Electronics,TV,26028
+88,Electronics,Table,18790
+89,Appliances,TV,52436
+90,Clothing,Shirt,69870
+91,Furniture,Shirt,22870
+92,Clothing,Laptop,65017
+93,Electronics,Table,39217
+94,Electronics,Mobile,54479
+95,Furniture,TV,10952
+96,Furniture,Mobile,42046
+97,Appliances,Chair,19753
+98,Electronics,TV,77804
+99,Electronics,Mobile,16090
+100,Electronics,TV,60743
+101,Appliances,TV,21604
+102,Clothing,Shirt,57159
+103,Furniture,Mobile,50264
+104,Appliances,Mobile,12302
+105,Appliances,Washing Machine,44037
+106,Electronics,Washing Machine,24261
+107,Furniture,Mobile,51055
+108,Clothing,Shirt,2497
+109,Electronics,TV,24646
+110,Appliances,Shirt,66590
+111,Appliances,TV,42223
+112,Furniture,Washing Machine,5146
+113,Furniture,Shirt,47406
+114,Furniture,Table,49292
+115,Electronics,TV,59714
+116,Appliances,Laptop,20039
+117,Furniture,Laptop,41796
+118,Clothing,Washing Machine,12084
+119,Furniture,Shirt,23878
+120,Furniture,Laptop,36689
+121,Electronics,Washing Machine,39820
+122,Electronics,Chair,30927
+123,Electronics,TV,29720
+124,Electronics,Mobile,47213
+125,Furniture,Laptop,21829
+126,Appliances,Mobile,21468
+127,Clothing,Shirt,64911
+128,Clothing,Laptop,44622
+129,Appliances,Table,3367
+130,Clothing,Table,7902
+131,Furniture,Washing Machine,29751
+132,Appliances,Mobile,36555
+133,Electronics,Washing Machine,17317
+134,Electronics,Chair,15920
+135,Electronics,Washing Machine,18703
+136,Furniture,TV,4665
+137,Electronics,Shirt,58386
+138,Electronics,TV,2732
+139,Electronics,Washing Machine,47730
+140,Clothing,Washing Machine,26749
+141,Appliances,Laptop,33407
+142,Clothing,Laptop,43838
+143,Furniture,Chair,26579
+144,Furniture,Mobile,64619
+145,Furniture,Table,59790
+146,Clothing,Shirt,47491
+147,Appliances,Mobile,29335
+148,Electronics,Table,63289
+149,Furniture,Laptop,55933
+150,Furniture,Shirt,64799
+151,Clothing,Washing Machine,74118
+152,Electronics,TV,21069
+153,Electronics,Chair,46549
+154,Clothing,Shirt,13373
+155,Clothing,Chair,18353
+156,Clothing,TV,38164
+157,Appliances,Chair,69589
+158,Furniture,Mobile,25752
+159,Furniture,Laptop,59748
+160,Furniture,Shirt,38016
+161,Appliances,Laptop,47961
+162,Clothing,Washing Machine,8529
+163,Furniture,Shirt,64587
+164,Furniture,TV,52701
+165,Furniture,TV,2389
+166,Appliances,Mobile,35096
+167,Clothing,Washing Machine,48646
+168,Furniture,Table,14227
+169,Furniture,Laptop,64916
+170,Appliances,Chair,55963
+171,Clothing,Shirt,21634
+172,Clothing,TV,76631
+173,Furniture,Washing Machine,14175
+174,Electronics,Table,1859
+175,Appliances,Chair,33352
+176,Electronics,Chair,52827
+177,Electronics,Washing Machine,1641
+178,Furniture,Washing Machine,50713
+179,Furniture,Washing Machine,37499
+180,Furniture,Laptop,57919
+181,Appliances,TV,39706
+182,Appliances,TV,17199
+183,Appliances,Mobile,25572
+184,Electronics,TV,58799
+185,Appliances,Washing Machine,25696
+186,Clothing,TV,69675
+187,Appliances,Laptop,54179
+188,Furniture,Shirt,25691
+189,Electronics,Mobile,648
+190,Appliances,Shirt,6649
+191,Furniture,Table,25746
+192,Furniture,Mobile,56634
+193,Clothing,Laptop,9710
+194,Clothing,Laptop,11824
+195,Appliances,TV,72041
+196,Electronics,Mobile,10807
+197,Electronics,Mobile,45808
+198,Appliances,TV,28816
+199,Appliances,Shirt,22070
+200,Appliances,Laptop,78283
+201,Electronics,Laptop,35830
+202,Clothing,Table,77281
+203,Electronics,Laptop,57332
+204,Furniture,Laptop,33655
+205,Clothing,Chair,16887
+206,Furniture,Chair,2927
+207,Electronics,Chair,26814
+208,Furniture,Washing Machine,17918
+209,Electronics,TV,24770
+210,Clothing,Washing Machine,6828
+211,Clothing,Laptop,2402
+212,Clothing,Chair,17805
+213,Furniture,TV,1193
+214,Appliances,Table,42126
+215,Clothing,Table,49753
+216,Electronics,Shirt,22697
+217,Furniture,Table,45813
+218,Clothing,Laptop,49610
+219,Appliances,TV,33339
+220,Clothing,Chair,37171
+221,Furniture,Laptop,7908
+222,Furniture,Shirt,29748
+223,Appliances,Shirt,51085
+224,Appliances,Laptop,55500
+225,Electronics,Table,10394
+226,Clothing,Chair,38915
+227,Furniture,Washing Machine,72726
+228,Appliances,Mobile,14602
+229,Furniture,Laptop,69247
+230,Appliances,Chair,24803
+231,Electronics,Mobile,17191
+232,Clothing,Mobile,13574
+233,Appliances,Shirt,10581
+234,Furniture,Washing Machine,10673
+235,Furniture,Washing Machine,32312
+236,Electronics,Laptop,77976
+237,Electronics,Laptop,8844
+238,Appliances,Chair,23499
+239,Clothing,Shirt,19595
+240,Appliances,Washing Machine,1117
+241,Furniture,TV,43797
+242,Appliances,Shirt,75746
+243,Electronics,Washing Machine,69957
+244,Appliances,TV,14719
+245,Electronics,Chair,66973
+246,Furniture,TV,79194
+247,Clothing,Washing Machine,2114
+248,Appliances,Table,54882
+249,Electronics,Mobile,7935
+250,Appliances,Table,19408
+251,Electronics,Mobile,53383
+252,Electronics,TV,48962
+253,Electronics,Chair,23414
+254,Appliances,Chair,45360
+255,Electronics,Mobile,1764
+256,Appliances,Mobile,21207
+257,Electronics,Mobile,18569
+258,Clothing,Mobile,58818
+259,Electronics,Laptop,45551
+260,Appliances,Washing Machine,51204
+261,Appliances,Washing Machine,12021
+262,Appliances,Chair,71681
+263,Furniture,Laptop,17368
+264,Clothing,Mobile,55456
+265,Clothing,Laptop,76466
+266,Clothing,Mobile,78880
+267,Furniture,TV,26057
+268,Furniture,Washing Machine,39627
+269,Clothing,Mobile,10885
+270,Electronics,TV,40165
+271,Electronics,Washing Machine,49119
+272,Clothing,Mobile,5748
+273,Electronics,TV,3112
+274,Appliances,Shirt,72019
+275,Furniture,Chair,64705
+276,Clothing,Washing Machine,13844
+277,Electronics,TV,27514
+278,Clothing,Chair,41542
+279,Clothing,Laptop,69132
+280,Appliances,Shirt,29624
+281,Furniture,Mobile,24484
+282,Furniture,Laptop,71799
+283,Clothing,Mobile,26763
+284,Appliances,Washing Machine,77802
+285,Electronics,Mobile,2489
+286,Furniture,TV,55660
+287,Clothing,Table,46257
+288,Electronics,Table,42311
+289,Clothing,Table,62157
+290,Electronics,Chair,25535
+291,Electronics,Table,63700
+292,Electronics,Mobile,26687
+293,Electronics,Laptop,39556
+294,Electronics,Chair,11261
+295,Electronics,Washing Machine,53406
+296,Appliances,Shirt,44820
+297,Electronics,Chair,73240
+298,Electronics,TV,21391
+299,Furniture,TV,59744
+300,Furniture,Laptop,74613
+301,Electronics,Shirt,63855
+302,Clothing,Table,48545
+303,Furniture,Shirt,70169
+304,Appliances,Laptop,31380
+305,Appliances,Chair,28391
+306,Appliances,Chair,35433
+307,Furniture,Chair,19537
+308,Appliances,Laptop,66233
+309,Appliances,Mobile,42965
+310,Clothing,Mobile,75244
+311,Clothing,TV,68551
+312,Furniture,Table,32368
+313,Electronics,Shirt,59416
+314,Clothing,TV,49218
+315,Electronics,Washing Machine,8170
+316,Clothing,Laptop,57947
+317,Clothing,Mobile,18916
+318,Clothing,Table,23100
+319,Clothing,Washing Machine,59925
+320,Electronics,Table,16222
+321,Furniture,Table,5781
+322,Electronics,TV,71054
+323,Appliances,TV,30455
+324,Electronics,Washing Machine,31695
+325,Appliances,Shirt,17220
+326,Electronics,Chair,6108
+327,Electronics,Mobile,14527
+328,Clothing,Shirt,37560
+329,Electronics,Mobile,17878
+330,Clothing,Washing Machine,77529
+331,Furniture,Mobile,599
+332,Electronics,Laptop,48209
+333,Clothing,Laptop,59201
+334,Appliances,Laptop,53429
+335,Clothing,Washing Machine,59586
+336,Appliances,TV,47178
+337,Electronics,Table,6389
+338,Furniture,Table,67026
+339,Electronics,Chair,46306
+340,Electronics,Chair,63391
+341,Clothing,Laptop,20263
+342,Appliances,Laptop,10337
+343,Furniture,Washing Machine,29048
+344,Appliances,Laptop,4742
+345,Furniture,Laptop,78225
+346,Electronics,Laptop,52080
+347,Clothing,Mobile,59618
+348,Appliances,Table,20071
+349,Electronics,Shirt,26564
+350,Electronics,Mobile,69776
+351,Clothing,TV,50495
+352,Appliances,Laptop,48571
+353,Electronics,Shirt,73301
+354,Clothing,Laptop,32271
+355,Furniture,Mobile,29384
+356,Electronics,Mobile,22952
+357,Furniture,Washing Machine,56452
+358,Electronics,Washing Machine,56552
+359,Clothing,Laptop,59357
+360,Furniture,Mobile,30731
+361,Clothing,TV,4427
+362,Appliances,Washing Machine,7999
+363,Electronics,Shirt,77236
+364,Appliances,Chair,19991
+365,Appliances,Mobile,29075
+366,Furniture,Table,35499
+367,Electronics,Shirt,74294
+368,Appliances,Chair,68116
+369,Electronics,Chair,56493
+370,Clothing,Shirt,18152
+371,Furniture,TV,37959
+372,Appliances,Mobile,25924
+373,Clothing,Shirt,40030
+374,Clothing,TV,1101
+375,Furniture,Shirt,78429
+376,Clothing,Laptop,57164
+377,Clothing,Table,26488
+378,Appliances,Washing Machine,68618
+379,Clothing,TV,77078
+380,Furniture,Washing Machine,66131
+381,Clothing,Laptop,53872
+382,Electronics,Table,8925
+383,Clothing,TV,79012
+384,Clothing,Table,70713
+385,Clothing,Chair,63979
+386,Clothing,Chair,46785
+387,Appliances,Table,64220
+388,Appliances,TV,23658
+389,Electronics,TV,57865
+390,Appliances,TV,34503
+391,Furniture,Mobile,48507
+392,Appliances,TV,41455
+393,Appliances,Mobile,52174
+394,Appliances,Mobile,15532
+395,Furniture,Table,57002
+396,Electronics,Washing Machine,25493
+397,Clothing,Mobile,17436
+398,Furniture,Washing Machine,40968
+399,Furniture,Mobile,22077
+400,Appliances,Table,70101
+401,Appliances,Mobile,9222
+402,Electronics,TV,30969
+403,Appliances,Washing Machine,62627
+404,Furniture,Laptop,63072
+405,Appliances,TV,43631
+406,Appliances,Washing Machine,79652
+407,Electronics,Laptop,3589
+408,Furniture,TV,6727
+409,Furniture,Washing Machine,5300
+410,Clothing,TV,66953
+411,Clothing,TV,24773
+412,Electronics,Shirt,23421
+413,Furniture,Shirt,2567
+414,Furniture,Mobile,27099
+415,Appliances,Mobile,35672
+416,Electronics,Washing Machine,65838
+417,Electronics,Mobile,24201
+418,Clothing,Mobile,74999
+419,Clothing,Table,47174
+420,Appliances,Chair,31632
+421,Clothing,Chair,52525
+422,Electronics,TV,14893
+423,Electronics,Shirt,50368
+424,Clothing,Washing Machine,29594
+425,Appliances,Chair,42540
+426,Appliances,Laptop,56330
+427,Clothing,Washing Machine,69873
+428,Furniture,Washing Machine,25156
+429,Furniture,Laptop,52080
+430,Clothing,Chair,68731
+431,Appliances,Laptop,5011
+432,Clothing,Mobile,27742
+433,Clothing,Washing Machine,65777
+434,Electronics,Table,20763
+435,Appliances,Shirt,69798
+436,Appliances,Laptop,29730
+437,Appliances,Shirt,33490
+438,Clothing,Washing Machine,14950
+439,Furniture,TV,15161
+440,Clothing,TV,17898
+441,Appliances,Shirt,34286
+442,Electronics,Washing Machine,61818
+443,Appliances,Laptop,19180
+444,Appliances,Shirt,31669
+445,Appliances,Table,28201
+446,Clothing,Washing Machine,55425
+447,Furniture,Mobile,31964
+448,Electronics,Mobile,5769
+449,Electronics,Shirt,11819
+450,Furniture,Mobile,4911
+451,Furniture,Table,75814
+452,Furniture,Chair,70531
+453,Electronics,Mobile,42975
+454,Electronics,Shirt,22131
+455,Appliances,Shirt,24953
+456,Clothing,Laptop,13118
+457,Clothing,Chair,71326
+458,Clothing,Laptop,45660
+459,Electronics,Table,78229
+460,Furniture,Mobile,72147
+461,Electronics,Washing Machine,7724
+462,Electronics,Shirt,55432
+463,Electronics,Mobile,51732
+464,Electronics,Table,26260
+465,Clothing,Mobile,71263
+466,Appliances,Shirt,56791
+467,Furniture,Mobile,18996
+468,Electronics,Mobile,36415
+469,Furniture,Table,55700
+470,Furniture,Mobile,69983
+471,Electronics,TV,43957
+472,Appliances,Washing Machine,39319
+473,Appliances,Shirt,49374
+474,Clothing,Shirt,9641
+475,Clothing,Washing Machine,21413
+476,Appliances,Chair,25701
+477,Electronics,Chair,66440
+478,Clothing,Chair,6255
+479,Electronics,Chair,25218
+480,Electronics,Washing Machine,19690
+481,Electronics,Chair,2318
+482,Electronics,Laptop,37917
+483,Furniture,TV,77520
+484,Furniture,Table,58622
+485,Electronics,TV,35208
+486,Appliances,Table,30950
+487,Furniture,Washing Machine,65434
+488,Electronics,Table,34257
+489,Electronics,Table,74516
+490,Clothing,Shirt,57398
+491,Clothing,Mobile,29952
+492,Clothing,Chair,69143
+493,Furniture,Shirt,18058
+494,Furniture,Chair,43265
+495,Clothing,Shirt,48907
+496,Clothing,Shirt,46954
+497,Electronics,Mobile,20421
+498,Appliances,Washing Machine,24475
+499,Clothing,Laptop,41048
+500,Electronics,Washing Machine,51340
+501,Furniture,Laptop,48745
+502,Clothing,Laptop,77255
+503,Furniture,Shirt,30792
+504,Electronics,Mobile,22727
+505,Clothing,Washing Machine,78428
+506,Furniture,Chair,52271
+507,Electronics,Shirt,26698
+508,Clothing,TV,50206
+509,Appliances,Washing Machine,6569
+510,Appliances,Washing Machine,29675
+511,Clothing,TV,22687
+512,Clothing,Laptop,17840
+513,Electronics,Laptop,58062
+514,Furniture,Chair,77689
+515,Furniture,TV,19940
+516,Clothing,TV,45108
+517,Appliances,Chair,68754
+518,Furniture,TV,4709
+519,Clothing,Laptop,74287
+520,Furniture,Washing Machine,54502
+521,Electronics,Laptop,55910
+522,Clothing,Table,78276
+523,Appliances,Table,41754
+524,Appliances,Laptop,66651
+525,Electronics,Chair,18467
+526,Electronics,Laptop,10819
+527,Appliances,Washing Machine,37123
+528,Appliances,Table,36775
+529,Electronics,Mobile,55136
+530,Appliances,Chair,55159
+531,Appliances,Mobile,47976
+532,Furniture,Chair,74574
+533,Appliances,Mobile,77737
+534,Electronics,Mobile,5756
+535,Furniture,TV,3724
+536,Furniture,Shirt,78667
+537,Appliances,Laptop,17103
+538,Furniture,Chair,22021
+539,Clothing,TV,65613
+540,Electronics,Table,30013
+541,Electronics,Mobile,1700
+542,Appliances,Laptop,55327
+543,Appliances,Washing Machine,71870
+544,Electronics,Chair,58817
+545,Electronics,Chair,72089
+546,Appliances,Table,33972
+547,Electronics,Mobile,29811
+548,Appliances,Laptop,60497
+549,Furniture,Mobile,59604
+550,Clothing,Laptop,23285
+551,Clothing,Table,68965
+552,Clothing,Mobile,35719
+553,Furniture,Washing Machine,1747
+554,Appliances,Table,50422
+555,Appliances,Table,70392
+556,Appliances,Chair,55542
+557,Electronics,Laptop,46326
+558,Clothing,TV,36695
+559,Appliances,Mobile,2873
+560,Appliances,Laptop,78551
+561,Furniture,Table,11339
+562,Appliances,Mobile,57715
+563,Clothing,Washing Machine,32345
+564,Appliances,Laptop,54361
+565,Furniture,Laptop,72804
+566,Clothing,Washing Machine,64884
+567,Electronics,TV,17952
+568,Appliances,TV,41981
+569,Appliances,Table,72521
+570,Appliances,TV,10971
+571,Appliances,Laptop,22748
+572,Furniture,Chair,38866
+573,Furniture,Chair,55114
+574,Clothing,Mobile,19199
+575,Furniture,Washing Machine,42208
+576,Appliances,Table,25967
+577,Clothing,Chair,44832
+578,Electronics,Mobile,16756
+579,Clothing,Shirt,44173
+580,Appliances,Mobile,76617
+581,Appliances,TV,45662
+582,Electronics,Laptop,69931
+583,Appliances,Table,20309
+584,Clothing,Shirt,33143
+585,Furniture,Shirt,55867
+586,Furniture,Shirt,3180
+587,Clothing,Shirt,56991
+588,Clothing,TV,21586
+589,Clothing,TV,52900
+590,Electronics,Shirt,61239
+591,Furniture,Chair,26455
+592,Electronics,Washing Machine,4538
+593,Electronics,TV,58994
+594,Appliances,Laptop,75645
+595,Furniture,Chair,76857
+596,Electronics,Mobile,66295
+597,Clothing,TV,17160
+598,Clothing,Washing Machine,42269
+599,Clothing,Mobile,70596
+600,Appliances,TV,40807
+601,Electronics,Laptop,36594
+602,Furniture,Washing Machine,30718
+603,Furniture,Washing Machine,19818
+604,Appliances,Laptop,36626
+605,Clothing,Shirt,61586
+606,Clothing,Mobile,62186
+607,Electronics,TV,47644
+608,Furniture,Washing Machine,68799
+609,Furniture,Table,14692
+610,Clothing,Table,62400
+611,Clothing,TV,61847
+612,Furniture,Mobile,3776
+613,Furniture,Washing Machine,48242
+614,Furniture,Shirt,74773
+615,Electronics,Mobile,54457
+616,Electronics,Table,4639
+617,Clothing,Washing Machine,14576
+618,Appliances,Washing Machine,28502
+619,Clothing,TV,65373
+620,Furniture,TV,12153
+621,Appliances,TV,36824
+622,Electronics,TV,14619
+623,Clothing,Mobile,9977
+624,Electronics,Shirt,29246
+625,Appliances,Washing Machine,26625
+626,Electronics,Mobile,8648
+627,Furniture,Shirt,31086
+628,Furniture,Chair,57848
+629,Electronics,Shirt,45009
+630,Clothing,Chair,14301
+631,Furniture,Shirt,28446
+632,Appliances,Shirt,76761
+633,Clothing,Table,42408
+634,Electronics,Table,56046
+635,Appliances,Laptop,46222
+636,Electronics,Chair,40811
+637,Clothing,Shirt,48824
+638,Furniture,Shirt,66267
+639,Furniture,Chair,36802
+640,Furniture,Shirt,14690
+641,Furniture,TV,22139
+642,Appliances,TV,59457
+643,Appliances,Laptop,63024
+644,Clothing,Mobile,8778
+645,Clothing,Chair,68063
+646,Clothing,TV,24564
+647,Electronics,Chair,30354
+648,Furniture,Shirt,68482
+649,Furniture,Table,72925
+650,Clothing,Laptop,22585
+651,Clothing,Laptop,56159
+652,Appliances,Table,76989
+653,Furniture,Shirt,76368
+654,Furniture,Chair,52206
+655,Furniture,Washing Machine,22432
+656,Appliances,Laptop,66755
+657,Clothing,Chair,31617
+658,Appliances,Mobile,40032
+659,Clothing,Shirt,36622
+660,Clothing,Laptop,76480
+661,Clothing,Table,28099
+662,Clothing,Shirt,62036
+663,Furniture,Laptop,25344
+664,Appliances,Table,42400
+665,Furniture,Mobile,49915
+666,Electronics,Chair,56619
+667,Furniture,Table,77291
+668,Clothing,Table,49093
+669,Clothing,TV,10324
+670,Clothing,Mobile,37370
+671,Furniture,Washing Machine,12352
+672,Clothing,Laptop,50050
+673,Electronics,Shirt,27739
+674,Furniture,TV,72619
+675,Furniture,Washing Machine,36120
+676,Electronics,Laptop,53299
+677,Furniture,Mobile,63492
+678,Clothing,Mobile,29264
+679,Clothing,Washing Machine,64776
+680,Electronics,Mobile,19292
+681,Electronics,Chair,55113
+682,Furniture,Washing Machine,37671
+683,Furniture,Table,29588
+684,Furniture,Table,40157
+685,Clothing,Mobile,1106
+686,Electronics,Mobile,18233
+687,Clothing,Laptop,40894
+688,Electronics,Shirt,61297
+689,Appliances,Washing Machine,6858
+690,Electronics,TV,44346
+691,Appliances,Washing Machine,74668
+692,Electronics,Chair,74807
+693,Clothing,Shirt,32584
+694,Furniture,Table,18193
+695,Furniture,Shirt,59666
+696,Furniture,Table,13426
+697,Appliances,Chair,77767
+698,Furniture,Laptop,52193
+699,Clothing,Chair,75996
+700,Clothing,Laptop,75865
+701,Electronics,Laptop,26936
+702,Furniture,Shirt,60616
+703,Clothing,TV,51220
+704,Furniture,Laptop,52679
+705,Electronics,Shirt,16892
+706,Appliances,Mobile,72955
+707,Clothing,Mobile,17086
+708,Clothing,Laptop,76538
+709,Furniture,Chair,63112
+710,Appliances,Chair,63055
+711,Clothing,Chair,13352
+712,Appliances,Mobile,78850
+713,Furniture,TV,69567
+714,Electronics,Shirt,28600
+715,Clothing,Laptop,73403
+716,Appliances,Table,41409
+717,Electronics,Chair,57207
+718,Appliances,Shirt,46535
+719,Furniture,Shirt,1161
+720,Electronics,TV,10717
+721,Clothing,Mobile,78871
+722,Clothing,Washing Machine,25940
+723,Electronics,Laptop,24242
+724,Appliances,Chair,7119
+725,Electronics,Mobile,75315
+726,Furniture,Washing Machine,6071
+727,Clothing,Laptop,61611
+728,Electronics,Table,55413
+729,Clothing,Laptop,36312
+730,Electronics,Laptop,22754
+731,Appliances,Shirt,15217
+732,Clothing,Chair,60338
+733,Electronics,TV,4870
+734,Electronics,Laptop,25596
+735,Furniture,Washing Machine,22292
+736,Clothing,Washing Machine,54898
+737,Electronics,Laptop,49255
+738,Furniture,Laptop,50781
+739,Electronics,TV,49118
+740,Clothing,Washing Machine,4148
+741,Electronics,Washing Machine,27720
+742,Clothing,Chair,39468
+743,Clothing,Table,56539
+744,Furniture,Washing Machine,69387
+745,Electronics,Table,1113
+746,Clothing,Table,73308
+747,Electronics,Washing Machine,47543
+748,Appliances,TV,41465
+749,Appliances,TV,53686
+750,Electronics,Chair,79381
+751,Furniture,Laptop,33128
+752,Appliances,TV,25614
+753,Clothing,Mobile,24581
+754,Electronics,Laptop,45161
+755,Clothing,Mobile,19403
+756,Clothing,Washing Machine,75859
+757,Appliances,Laptop,12488
+758,Clothing,Laptop,33823
+759,Electronics,Mobile,77141
+760,Furniture,Chair,4842
+761,Appliances,TV,9008
+762,Appliances,Washing Machine,77374
+763,Electronics,Washing Machine,51939
+764,Furniture,TV,55367
+765,Furniture,Washing Machine,53481
+766,Clothing,Laptop,31974
+767,Furniture,Shirt,40895
+768,Electronics,Table,63075
+769,Furniture,Shirt,4664
+770,Furniture,Mobile,32213
+771,Clothing,TV,1885
+772,Clothing,Laptop,43477
+773,Electronics,Chair,62225
+774,Furniture,Chair,55214
+775,Furniture,Laptop,23178
+776,Appliances,Mobile,65521
+777,Furniture,TV,22487
+778,Appliances,Washing Machine,62380
+779,Clothing,Washing Machine,30092
+780,Clothing,Table,13987
+781,Clothing,TV,65040
+782,Appliances,Laptop,7240
+783,Appliances,Table,74042
+784,Appliances,Chair,76828
+785,Furniture,Shirt,10546
+786,Clothing,Shirt,2978
+787,Appliances,Washing Machine,31831
+788,Clothing,Shirt,14162
+789,Appliances,TV,3463
+790,Appliances,Washing Machine,31713
+791,Clothing,Shirt,26246
+792,Furniture,Table,69829
+793,Electronics,Laptop,68496
+794,Appliances,Table,40818
+795,Clothing,TV,30970
+796,Clothing,Chair,60818
+797,Appliances,TV,12313
+798,Clothing,Laptop,50268
+799,Electronics,TV,18869
+800,Furniture,Chair,15810
+801,Appliances,Laptop,20233
+802,Clothing,Table,42174
+803,Clothing,Mobile,9209
+804,Clothing,Table,13663
+805,Furniture,Laptop,74934
+806,Clothing,TV,62949
+807,Appliances,Chair,2795
+808,Furniture,Table,79712
+809,Furniture,Laptop,22321
+810,Appliances,Chair,42240
+811,Clothing,Shirt,65506
+812,Appliances,Chair,49331
+813,Furniture,Chair,38946
+814,Clothing,TV,29359
+815,Appliances,Laptop,39193
+816,Electronics,Chair,72273
+817,Furniture,Chair,64681
+818,Clothing,Table,46543
+819,Electronics,Chair,78618
+820,Appliances,Shirt,45296
+821,Clothing,TV,48647
+822,Clothing,Mobile,13549
+823,Electronics,Laptop,16656
+824,Electronics,Chair,11155
+825,Furniture,Shirt,30758
+826,Electronics,Shirt,36475
+827,Clothing,Chair,27784
+828,Clothing,Washing Machine,3210
+829,Appliances,Table,61862
+830,Furniture,Chair,21838
+831,Appliances,Table,67565
+832,Clothing,Table,66215
+833,Appliances,Mobile,35963
+834,Electronics,Laptop,21304
+835,Appliances,Mobile,45332
+836,Clothing,Laptop,45745
+837,Electronics,Washing Machine,50612
+838,Clothing,Shirt,40626
+839,Furniture,Mobile,3275
+840,Furniture,Table,11929
+841,Electronics,Chair,1781
+842,Furniture,Washing Machine,45791
+843,Furniture,Laptop,34685
+844,Furniture,Mobile,1240
+845,Furniture,Washing Machine,23605
+846,Clothing,TV,5055
+847,Electronics,Mobile,19970
+848,Electronics,Table,33738
+849,Clothing,TV,23911
+850,Appliances,Mobile,43461
+851,Appliances,Laptop,30000
+852,Furniture,TV,27794
+853,Electronics,Shirt,61160
+854,Electronics,TV,50841
+855,Electronics,Laptop,55440
+856,Appliances,Chair,9921
+857,Furniture,Chair,18028
+858,Electronics,Laptop,65499
+859,Appliances,Shirt,12300
+860,Clothing,Laptop,69775
+861,Electronics,Laptop,28758
+862,Clothing,Washing Machine,69969
+863,Electronics,TV,71663
+864,Appliances,Shirt,14030
+865,Appliances,Mobile,40635
+866,Electronics,Washing Machine,8547
+867,Furniture,Shirt,74310
+868,Furniture,Table,53620
+869,Appliances,Chair,13664
+870,Clothing,Mobile,17759
+871,Clothing,Chair,8684
+872,Electronics,Shirt,2064
+873,Clothing,Table,44593
+874,Clothing,Laptop,64385
+875,Clothing,Chair,71466
+876,Appliances,Laptop,14111
+877,Electronics,Chair,28319
+878,Electronics,Shirt,33422
+879,Electronics,Table,1615
+880,Appliances,Chair,26255
+881,Appliances,Table,78328
+882,Appliances,Shirt,12787
+883,Appliances,Mobile,40626
+884,Furniture,Washing Machine,14362
+885,Clothing,Table,38471
+886,Electronics,Chair,30050
+887,Appliances,Mobile,30607
+888,Electronics,Shirt,26494
+889,Furniture,Table,15048
+890,Appliances,Chair,72650
+891,Furniture,TV,45776
+892,Appliances,Table,18966
+893,Electronics,Table,5421
+894,Clothing,Laptop,59626
+895,Furniture,Chair,36561
+896,Clothing,Washing Machine,74927
+897,Furniture,Table,22601
+898,Appliances,Mobile,67659
+899,Clothing,Chair,33197
+900,Electronics,Washing Machine,25729
+901,Electronics,Chair,21236
+902,Clothing,TV,68586
+903,Electronics,Washing Machine,43877
+904,Electronics,Washing Machine,1792
+905,Appliances,Table,30358
+906,Clothing,Laptop,8571
+907,Clothing,Chair,58126
+908,Furniture,Mobile,69765
+909,Appliances,TV,9772
+910,Electronics,Mobile,45935
+911,Furniture,Laptop,5477
+912,Clothing,Mobile,32252
+913,Furniture,Chair,54574
+914,Clothing,Mobile,69814
+915,Electronics,TV,26604
+916,Appliances,Chair,70409
+917,Appliances,Washing Machine,22437
+918,Electronics,Table,52106
+919,Furniture,Laptop,76420
+920,Furniture,Laptop,18810
+921,Appliances,Shirt,17628
+922,Furniture,Mobile,62488
+923,Electronics,Chair,52535
+924,Clothing,TV,68284
+925,Furniture,Table,30649
+926,Appliances,TV,13296
+927,Appliances,Mobile,9053
+928,Electronics,TV,21142
+929,Appliances,Table,1658
+930,Electronics,Chair,73904
+931,Furniture,TV,46399
+932,Furniture,Mobile,29679
+933,Furniture,Mobile,31704
+934,Electronics,TV,17828
+935,Appliances,Shirt,38381
+936,Electronics,Table,5303
+937,Furniture,Mobile,31103
+938,Furniture,TV,78056
+939,Furniture,Table,52589
+940,Furniture,TV,62763
+941,Furniture,TV,15956
+942,Electronics,Chair,58881
+943,Furniture,Table,29047
+944,Electronics,Chair,64665
+945,Electronics,Chair,45255
+946,Furniture,Washing Machine,24181
+947,Furniture,Table,49655
+948,Clothing,Laptop,5254
+949,Furniture,Shirt,12977
+950,Electronics,Washing Machine,71099
+951,Appliances,Washing Machine,12444
+952,Electronics,Table,64115
+953,Furniture,Washing Machine,12367
+954,Electronics,Washing Machine,34880
+955,Appliances,Shirt,62017
+956,Appliances,Mobile,5029
+957,Appliances,Shirt,25287
+958,Electronics,Shirt,35508
+959,Appliances,Chair,47167
+960,Appliances,Laptop,70358
+961,Electronics,Table,71999
+962,Furniture,Shirt,7653
+963,Appliances,Mobile,74906
+964,Clothing,TV,29357
+965,Clothing,TV,11978
+966,Electronics,Laptop,35824
+967,Appliances,Shirt,32652
+968,Electronics,Shirt,8295
+969,Furniture,Laptop,35655
+970,Electronics,Mobile,19250
+971,Electronics,TV,10978
+972,Clothing,Table,11249
+973,Appliances,Chair,50446
+974,Electronics,Shirt,43961
+975,Clothing,Mobile,4281
+976,Furniture,Washing Machine,55644
+977,Electronics,TV,26733
+978,Electronics,Shirt,53357
+979,Electronics,Laptop,75124
+980,Furniture,Washing Machine,13029
+981,Clothing,Table,575
+982,Furniture,TV,78671
+983,Electronics,TV,2157
+984,Clothing,Chair,71885
+985,Electronics,Chair,51523
+986,Clothing,Chair,14667
+987,Electronics,TV,77971
+988,Clothing,Shirt,38137
+989,Appliances,Shirt,15328
+990,Furniture,Washing Machine,69126
+991,Electronics,Shirt,39116
+992,Clothing,Table,51916
+993,Electronics,Washing Machine,2023
+994,Clothing,TV,8690
+995,Furniture,Laptop,69532
+996,Appliances,Chair,55464
+997,Electronics,Table,62350
+998,Clothing,Washing Machine,76786
+999,Furniture,Shirt,51579
+1000,Appliances,Washing Machine,14940
+1001,Furniture,Shirt,74516
+1002,Furniture,Washing Machine,55198
+1003,Electronics,Washing Machine,15466
+1004,Furniture,TV,6545
+1005,Electronics,Washing Machine,63297
+1006,Appliances,Laptop,55639
+1007,Electronics,Chair,72199
+1008,Furniture,Shirt,76277
+1009,Furniture,Washing Machine,67659
+1010,Clothing,Laptop,17136
+1011,Furniture,TV,60114
+1012,Electronics,Shirt,78953
+1013,Appliances,Table,47829
+1014,Clothing,Table,39750
+1015,Appliances,TV,71814
+1016,Furniture,Laptop,17251
+1017,Clothing,Shirt,14303
+1018,Electronics,Laptop,43030
+1019,Furniture,Shirt,2530
+1020,Electronics,Laptop,60914
+1021,Appliances,Table,32540
+1022,Clothing,Washing Machine,14445
+1023,Electronics,Shirt,11138
+1024,Electronics,Shirt,64967
+1025,Furniture,Chair,62483
+1026,Electronics,Washing Machine,8058
+1027,Clothing,Shirt,29037
+1028,Appliances,Mobile,10537
+1029,Appliances,Laptop,21507
+1030,Clothing,Washing Machine,52989
+1031,Clothing,Chair,35564
+1032,Appliances,Washing Machine,10923
+1033,Furniture,Mobile,65510
+1034,Electronics,Mobile,24729
+1035,Electronics,Washing Machine,25128
+1036,Furniture,TV,43029
+1037,Appliances,TV,45384
+1038,Appliances,TV,5704
+1039,Furniture,Chair,34676
+1040,Furniture,Washing Machine,56509
+1041,Clothing,Laptop,50222
+1042,Clothing,Chair,73046
+1043,Appliances,Table,50700
+1044,Appliances,Chair,3574
+1045,Electronics,Washing Machine,34121
+1046,Appliances,Washing Machine,11353
+1047,Appliances,Table,70325
+1048,Electronics,Mobile,55498
+1049,Clothing,Washing Machine,32876
+1050,Furniture,Mobile,56667
+1051,Electronics,Mobile,55627
+1052,Electronics,Laptop,32211
+1053,Appliances,TV,5996
+1054,Furniture,Mobile,8420
+1055,Appliances,Chair,52814
+1056,Furniture,TV,3200
+1057,Electronics,Mobile,18458
+1058,Furniture,TV,15888
+1059,Appliances,Shirt,7692
+1060,Furniture,Shirt,30470
+1061,Furniture,Laptop,6068
+1062,Furniture,Washing Machine,2051
+1063,Appliances,Washing Machine,37947
+1064,Electronics,Table,29370
+1065,Clothing,Mobile,53453
+1066,Electronics,Chair,77762
+1067,Furniture,Shirt,13484
+1068,Clothing,Shirt,44704
+1069,Furniture,Table,41895
+1070,Furniture,Table,18351
+1071,Electronics,Shirt,20248
+1072,Appliances,Laptop,67570
+1073,Furniture,Washing Machine,6984
+1074,Furniture,Mobile,9713
+1075,Furniture,TV,20702
+1076,Electronics,TV,55782
+1077,Clothing,Mobile,21425
+1078,Electronics,Washing Machine,62872
+1079,Clothing,TV,69866
+1080,Appliances,Laptop,57703
+1081,Furniture,Shirt,66545
+1082,Furniture,Laptop,46342
+1083,Electronics,Laptop,53401
+1084,Electronics,Chair,27757
+1085,Clothing,Mobile,56770
+1086,Furniture,Shirt,18324
+1087,Clothing,Laptop,22349
+1088,Furniture,Laptop,8081
+1089,Furniture,Washing Machine,27249
+1090,Electronics,Table,49470
+1091,Furniture,Table,71265
+1092,Appliances,Table,948
+1093,Electronics,Mobile,30337
+1094,Appliances,Chair,17517
+1095,Appliances,Mobile,6386
+1096,Clothing,TV,62980
+1097,Clothing,Washing Machine,25790
+1098,Clothing,Laptop,22493
+1099,Electronics,Mobile,38914
+1100,Furniture,Table,23999
+1101,Appliances,Chair,66953
+1102,Clothing,Washing Machine,13998
+1103,Clothing,Laptop,7437
+1104,Furniture,Shirt,47194
+1105,Clothing,Chair,63198
+1106,Appliances,Mobile,51684
+1107,Electronics,Mobile,74826
+1108,Clothing,Chair,79299
+1109,Furniture,Chair,32554
+1110,Appliances,Laptop,14003
+1111,Appliances,Shirt,502
+1112,Electronics,Table,5777
+1113,Appliances,Shirt,38573
+1114,Electronics,Shirt,48768
+1115,Appliances,Chair,27067
+1116,Furniture,Laptop,72075
+1117,Electronics,Chair,43386
+1118,Appliances,TV,70182
+1119,Appliances,Chair,4262
+1120,Clothing,TV,60671
+1121,Furniture,Table,19356
+1122,Clothing,Laptop,63338
+1123,Clothing,Mobile,24676
+1124,Appliances,Laptop,48834
+1125,Electronics,Laptop,31762
+1126,Appliances,Laptop,67838
+1127,Appliances,Table,8855
+1128,Furniture,Table,59500
+1129,Furniture,Washing Machine,43641
+1130,Appliances,TV,25710
+1131,Furniture,Mobile,75183
+1132,Clothing,Table,48717
+1133,Appliances,TV,27195
+1134,Clothing,Table,11098
+1135,Appliances,Laptop,14865
+1136,Clothing,Laptop,33986
+1137,Electronics,TV,32409
+1138,Appliances,Chair,20347
+1139,Electronics,Chair,21500
+1140,Electronics,Chair,14088
+1141,Appliances,TV,50488
+1142,Furniture,Table,77574
+1143,Appliances,Chair,10988
+1144,Appliances,Mobile,76387
+1145,Furniture,TV,8259
+1146,Clothing,Chair,67077
+1147,Furniture,Washing Machine,57279
+1148,Clothing,Washing Machine,14704
+1149,Electronics,Laptop,70838
+1150,Appliances,Table,78522
+1151,Furniture,TV,56018
+1152,Furniture,Washing Machine,21067
+1153,Clothing,Mobile,12195
+1154,Electronics,Laptop,58808
+1155,Appliances,Washing Machine,18805
+1156,Furniture,Shirt,68905
+1157,Clothing,Chair,62237
+1158,Electronics,Washing Machine,25750
+1159,Electronics,Washing Machine,49241
+1160,Clothing,Laptop,2736
+1161,Electronics,Table,72550
+1162,Clothing,Chair,5423
+1163,Clothing,Chair,47590
+1164,Clothing,Shirt,53871
+1165,Electronics,Chair,35281
+1166,Appliances,Chair,2852
+1167,Appliances,Table,18743
+1168,Furniture,Chair,18934
+1169,Clothing,Table,2543
+1170,Furniture,Laptop,21558
+1171,Furniture,Mobile,3228
+1172,Furniture,Table,55333
+1173,Clothing,Chair,32882
+1174,Furniture,Laptop,62136
+1175,Clothing,Laptop,17325
+1176,Electronics,Washing Machine,74853
+1177,Clothing,Washing Machine,47609
+1178,Clothing,Mobile,61194
+1179,Clothing,Mobile,31904
+1180,Appliances,Washing Machine,72149
+1181,Electronics,TV,58802
+1182,Clothing,Washing Machine,58882
+1183,Appliances,Laptop,73591
+1184,Clothing,Shirt,49742
+1185,Electronics,Shirt,52416
+1186,Electronics,Table,55530
+1187,Furniture,Washing Machine,57691
+1188,Appliances,Chair,22931
+1189,Clothing,Table,4312
+1190,Clothing,TV,8876
+1191,Appliances,Table,74422
+1192,Appliances,Chair,57859
+1193,Furniture,Shirt,3652
+1194,Furniture,Chair,36942
+1195,Furniture,Chair,22653
+1196,Furniture,Laptop,23092
+1197,Electronics,Shirt,79462
+1198,Appliances,Washing Machine,37648
+1199,Furniture,TV,63655
+1200,Clothing,Washing Machine,59283
+1201,Clothing,Laptop,45528
+1202,Furniture,Shirt,2398
+1203,Furniture,Table,53396
+1204,Clothing,Laptop,10185
+1205,Furniture,Washing Machine,23294
+1206,Appliances,Mobile,13523
+1207,Electronics,Laptop,22715
+1208,Clothing,Mobile,39702
+1209,Electronics,Mobile,78695
+1210,Furniture,TV,8287
+1211,Electronics,Chair,55248
+1212,Furniture,Chair,32391
+1213,Furniture,Chair,22508
+1214,Clothing,Mobile,56619
+1215,Appliances,Washing Machine,69970
+1216,Electronics,Chair,1937
+1217,Electronics,TV,74065
+1218,Furniture,Chair,48826
+1219,Appliances,Table,51977
+1220,Furniture,TV,18935
+1221,Clothing,Mobile,33418
+1222,Clothing,Mobile,43513
+1223,Appliances,Chair,24934
+1224,Electronics,Table,12216
+1225,Appliances,Table,59827
+1226,Electronics,Laptop,40762
+1227,Electronics,Laptop,4500
+1228,Electronics,Chair,9613
+1229,Furniture,TV,66120
+1230,Furniture,Mobile,9109
+1231,Appliances,TV,12941
+1232,Furniture,Table,11453
+1233,Furniture,Table,58549
+1234,Clothing,Table,49159
+1235,Appliances,Mobile,9064
+1236,Electronics,Shirt,50746
+1237,Appliances,Laptop,58747
+1238,Furniture,Shirt,14893
+1239,Electronics,Chair,5364
+1240,Clothing,Laptop,53968
+1241,Appliances,Table,50834
+1242,Clothing,TV,16507
+1243,Electronics,TV,26829
+1244,Furniture,Table,44209
+1245,Clothing,Mobile,54141
+1246,Furniture,Shirt,76037
+1247,Appliances,Mobile,63217
+1248,Electronics,Shirt,71128
+1249,Furniture,Shirt,11088
+1250,Electronics,Mobile,41781
+1251,Appliances,Chair,34471
+1252,Appliances,Washing Machine,16694
+1253,Appliances,TV,20555
+1254,Furniture,Shirt,30558
+1255,Furniture,Washing Machine,32547
+1256,Clothing,TV,8049
+1257,Furniture,Shirt,24897
+1258,Furniture,Shirt,17009
+1259,Clothing,Shirt,54753
+1260,Clothing,Chair,43881
+1261,Appliances,TV,30375
+1262,Furniture,Chair,64542
+1263,Furniture,Chair,44222
+1264,Furniture,Laptop,20574
+1265,Appliances,TV,52811
+1266,Appliances,Chair,55794
+1267,Clothing,Laptop,4097
+1268,Furniture,TV,52966
+1269,Electronics,Mobile,3077
+1270,Electronics,TV,11590
+1271,Clothing,Table,60010
+1272,Clothing,Washing Machine,2110
+1273,Furniture,Table,5796
+1274,Clothing,Washing Machine,21704
+1275,Clothing,Mobile,46460
+1276,Furniture,Washing Machine,52515
+1277,Furniture,Mobile,20916
+1278,Appliances,TV,69889
+1279,Clothing,Table,11059
+1280,Electronics,Laptop,78378
+1281,Appliances,TV,14638
+1282,Electronics,Shirt,30786
+1283,Clothing,TV,47561
+1284,Appliances,Washing Machine,41922
+1285,Appliances,Shirt,21892
+1286,Furniture,Shirt,9626
+1287,Clothing,TV,26319
+1288,Furniture,Chair,50162
+1289,Clothing,Laptop,12453
+1290,Clothing,Laptop,15198
+1291,Clothing,Mobile,38481
+1292,Clothing,Table,36034
+1293,Furniture,Chair,78798
+1294,Clothing,Table,42229
+1295,Clothing,Shirt,727
+1296,Appliances,Shirt,11086
+1297,Furniture,Table,34075
+1298,Appliances,Laptop,72396
+1299,Appliances,Chair,12763
+1300,Clothing,Washing Machine,65978
+1301,Furniture,Shirt,6016
+1302,Furniture,Chair,43352
+1303,Clothing,Mobile,50375
+1304,Appliances,TV,77289
+1305,Clothing,Laptop,60165
+1306,Electronics,Chair,27326
+1307,Electronics,Mobile,37303
+1308,Clothing,Washing Machine,47414
+1309,Clothing,Table,72487
+1310,Appliances,Table,63161
+1311,Furniture,Mobile,26818
+1312,Furniture,Laptop,65993
+1313,Clothing,Table,79218
+1314,Clothing,Laptop,70197
+1315,Clothing,Laptop,45763
+1316,Furniture,Table,58121
+1317,Clothing,Washing Machine,13412
+1318,Appliances,TV,66174
+1319,Furniture,Chair,63131
+1320,Electronics,TV,58910
+1321,Electronics,Table,77164
+1322,Clothing,Chair,77107
+1323,Clothing,Laptop,4866
+1324,Furniture,Shirt,17949
+1325,Appliances,Washing Machine,26696
+1326,Electronics,Laptop,46906
+1327,Clothing,Shirt,21916
+1328,Furniture,Washing Machine,23289
+1329,Clothing,Shirt,27034
+1330,Furniture,TV,22724
+1331,Electronics,TV,44503
+1332,Appliances,TV,55876
+1333,Appliances,Mobile,54158
+1334,Electronics,TV,49530
+1335,Appliances,Washing Machine,65150
+1336,Furniture,Washing Machine,74957
+1337,Appliances,TV,8549
+1338,Clothing,Laptop,65512
+1339,Electronics,TV,24154
+1340,Electronics,TV,33318
+1341,Clothing,Table,25115
+1342,Electronics,Shirt,22906
+1343,Furniture,Table,52620
+1344,Furniture,Shirt,6866
+1345,Furniture,Chair,41977
+1346,Clothing,Mobile,74191
+1347,Electronics,Washing Machine,78930
+1348,Appliances,Chair,57225
+1349,Clothing,TV,62779
+1350,Furniture,Washing Machine,10621
+1351,Electronics,Washing Machine,62682
+1352,Electronics,Mobile,29625
+1353,Clothing,Mobile,21373
+1354,Furniture,Shirt,24346
+1355,Clothing,Chair,56365
+1356,Clothing,Table,68765
+1357,Appliances,Washing Machine,42784
+1358,Furniture,Laptop,30223
+1359,Appliances,Chair,17484
+1360,Clothing,Washing Machine,46159
+1361,Clothing,Shirt,35064
+1362,Electronics,Mobile,9004
+1363,Electronics,TV,79376
+1364,Electronics,Mobile,62686
+1365,Appliances,Mobile,64044
+1366,Clothing,Mobile,71813
+1367,Furniture,TV,16269
+1368,Clothing,Table,63096
+1369,Furniture,Table,53647
+1370,Appliances,Washing Machine,34999
+1371,Furniture,Washing Machine,65607
+1372,Appliances,Chair,37695
+1373,Furniture,Mobile,22452
+1374,Furniture,Shirt,44975
+1375,Appliances,Mobile,17325
+1376,Furniture,TV,36316
+1377,Clothing,Laptop,910
+1378,Electronics,Laptop,60104
+1379,Electronics,Mobile,8800
+1380,Appliances,Laptop,8169
+1381,Furniture,Laptop,62484
+1382,Appliances,Mobile,6368
+1383,Appliances,Table,19820
+1384,Furniture,Table,63416
+1385,Electronics,Shirt,56434
+1386,Clothing,Washing Machine,8578
+1387,Electronics,Table,76687
+1388,Furniture,Mobile,2226
+1389,Electronics,Shirt,20049
+1390,Appliances,Laptop,983
+1391,Appliances,Mobile,72999
+1392,Appliances,Chair,50991
+1393,Clothing,Shirt,23085
+1394,Electronics,Laptop,1106
+1395,Furniture,Mobile,71297
+1396,Clothing,Shirt,40198
+1397,Furniture,Washing Machine,12522
+1398,Appliances,Washing Machine,53870
+1399,Appliances,Laptop,19945
+1400,Appliances,Table,67853
+1401,Electronics,Washing Machine,37989
+1402,Furniture,TV,17835
+1403,Furniture,Chair,3306
+1404,Clothing,TV,42335
+1405,Electronics,TV,47621
+1406,Furniture,Shirt,26584
+1407,Clothing,TV,65751
+1408,Clothing,Laptop,47847
+1409,Clothing,Chair,29180
+1410,Clothing,Laptop,12109
+1411,Appliances,Table,37485
+1412,Furniture,Mobile,73568
+1413,Clothing,TV,73529
+1414,Clothing,Laptop,32071
+1415,Clothing,Mobile,36155
+1416,Furniture,Laptop,9824
+1417,Electronics,Shirt,19767
+1418,Furniture,Table,32076
+1419,Appliances,Chair,21522
+1420,Electronics,Mobile,68154
+1421,Electronics,Chair,18082
+1422,Electronics,Laptop,57112
+1423,Appliances,Shirt,32081
+1424,Furniture,TV,35012
+1425,Clothing,Laptop,43219
+1426,Electronics,Table,19974
+1427,Appliances,Laptop,11856
+1428,Appliances,Table,26152
+1429,Appliances,Laptop,26097
+1430,Clothing,TV,69522
+1431,Furniture,Chair,59415
+1432,Appliances,Laptop,58999
+1433,Furniture,Mobile,38042
+1434,Electronics,Washing Machine,49364
+1435,Clothing,Mobile,69919
+1436,Electronics,Shirt,37454
+1437,Furniture,Mobile,57628
+1438,Clothing,Table,76634
+1439,Appliances,Laptop,39252
+1440,Electronics,Chair,20761
+1441,Furniture,Shirt,70077
+1442,Appliances,Laptop,36020
+1443,Electronics,Washing Machine,20069
+1444,Furniture,Laptop,50070
+1445,Appliances,Washing Machine,13889
+1446,Appliances,Washing Machine,41017
+1447,Clothing,Mobile,40922
+1448,Appliances,Washing Machine,59483
+1449,Furniture,Washing Machine,51305
+1450,Furniture,TV,6285
+1451,Appliances,Shirt,49349
+1452,Appliances,Shirt,40211
+1453,Appliances,Chair,4898
+1454,Clothing,TV,68011
+1455,Appliances,Table,14925
+1456,Clothing,Laptop,76837
+1457,Appliances,Chair,23382
+1458,Clothing,Table,78525
+1459,Appliances,Mobile,21933
+1460,Clothing,Chair,10383
+1461,Electronics,Chair,71250
+1462,Appliances,Mobile,21674
+1463,Clothing,Washing Machine,63131
+1464,Clothing,Mobile,21992
+1465,Furniture,Laptop,28845
+1466,Furniture,Mobile,65851
+1467,Furniture,Shirt,78320
+1468,Furniture,Chair,17313
+1469,Electronics,Shirt,37181
+1470,Clothing,Shirt,22688
+1471,Electronics,Mobile,36989
+1472,Furniture,Laptop,34649
+1473,Furniture,Shirt,14627
+1474,Furniture,Washing Machine,2255
+1475,Furniture,Washing Machine,63979
+1476,Furniture,Table,21484
+1477,Electronics,TV,68947
+1478,Electronics,Table,39161
+1479,Clothing,Laptop,65041
+1480,Electronics,Table,70518
+1481,Appliances,Washing Machine,59945
+1482,Furniture,Shirt,2530
+1483,Clothing,Shirt,55805
+1484,Furniture,TV,39174
+1485,Appliances,Washing Machine,49786
+1486,Furniture,Shirt,68656
+1487,Appliances,Table,35841
+1488,Appliances,Mobile,79753
+1489,Clothing,Washing Machine,54797
+1490,Appliances,Shirt,55214
+1491,Appliances,Table,54762
+1492,Furniture,Table,24027
+1493,Clothing,Shirt,24259
+1494,Clothing,Shirt,26764
+1495,Appliances,Laptop,54375
+1496,Furniture,Laptop,39612
+1497,Clothing,Washing Machine,77480
+1498,Appliances,Chair,13985
+1499,Electronics,Table,64855
+1500,Furniture,Shirt,12082
+1501,Appliances,Mobile,18022
+1502,Clothing,Chair,23330
+1503,Appliances,Table,49793
+1504,Appliances,Chair,37891
+1505,Electronics,Table,5767
+1506,Furniture,Table,18408
+1507,Electronics,Chair,79734
+1508,Electronics,Laptop,22777
+1509,Electronics,Table,26128
+1510,Furniture,Washing Machine,6903
+1511,Electronics,Chair,13748
+1512,Clothing,TV,68091
+1513,Furniture,Laptop,69411
+1514,Clothing,Mobile,24067
+1515,Furniture,Shirt,36642
+1516,Clothing,Table,78098
+1517,Appliances,TV,6739
+1518,Electronics,Table,12909
+1519,Clothing,TV,78352
+1520,Clothing,Washing Machine,24170
+1521,Electronics,Laptop,55076
+1522,Electronics,Table,26150
+1523,Furniture,Shirt,34812
+1524,Furniture,TV,57185
+1525,Clothing,Laptop,72363
+1526,Furniture,Shirt,52807
+1527,Electronics,Table,61846
+1528,Furniture,TV,38348
+1529,Furniture,Mobile,61602
+1530,Furniture,TV,2026
+1531,Appliances,Washing Machine,75030
+1532,Furniture,Mobile,34353
+1533,Clothing,Shirt,42845
+1534,Electronics,Mobile,12910
+1535,Furniture,TV,75749
+1536,Clothing,Chair,5734
+1537,Appliances,Mobile,51560
+1538,Furniture,Washing Machine,55128
+1539,Furniture,Washing Machine,63879
+1540,Appliances,TV,66789
+1541,Clothing,Table,24658
+1542,Clothing,TV,59885
+1543,Clothing,Mobile,32384
+1544,Clothing,Shirt,60351
+1545,Electronics,Laptop,34862
+1546,Clothing,Chair,4420
+1547,Appliances,TV,69282
+1548,Clothing,Chair,18479
+1549,Furniture,Chair,69276
+1550,Furniture,Washing Machine,35647
+1551,Furniture,Washing Machine,3435
+1552,Furniture,Table,30231
+1553,Electronics,Mobile,40768
+1554,Furniture,Washing Machine,598
+1555,Furniture,Chair,15928
+1556,Appliances,Washing Machine,62080
+1557,Electronics,TV,26811
+1558,Clothing,Mobile,7658
+1559,Appliances,Washing Machine,55803
+1560,Furniture,TV,65426
+1561,Furniture,Mobile,38788
+1562,Furniture,Table,52544
+1563,Electronics,Washing Machine,22912
+1564,Furniture,Mobile,65884
+1565,Appliances,TV,36449
+1566,Appliances,TV,59437
+1567,Electronics,Mobile,9547
+1568,Furniture,TV,21888
+1569,Furniture,Shirt,28088
+1570,Furniture,Laptop,53299
+1571,Electronics,Table,39207
+1572,Electronics,Washing Machine,4473
+1573,Furniture,Laptop,2473
+1574,Appliances,Washing Machine,26833
+1575,Electronics,Chair,78402
+1576,Electronics,Chair,32792
+1577,Appliances,Mobile,27051
+1578,Appliances,Laptop,17583
+1579,Furniture,Shirt,51302
+1580,Furniture,Mobile,15288
+1581,Furniture,Mobile,8352
+1582,Furniture,Shirt,72813
+1583,Clothing,Mobile,57133
+1584,Electronics,Chair,41681
+1585,Appliances,Shirt,13558
+1586,Clothing,TV,39998
+1587,Clothing,Mobile,38097
+1588,Clothing,Shirt,20189
+1589,Furniture,Shirt,620
+1590,Appliances,TV,30229
+1591,Furniture,Shirt,16525
+1592,Appliances,TV,29301
+1593,Furniture,Shirt,3950
+1594,Appliances,Mobile,44666
+1595,Furniture,Mobile,11623
+1596,Electronics,Mobile,65047
+1597,Furniture,Laptop,28622
+1598,Appliances,Washing Machine,25869
+1599,Clothing,Laptop,57415
+1600,Furniture,Table,16854
+1601,Electronics,TV,24141
+1602,Electronics,Laptop,71766
+1603,Furniture,Shirt,44856
+1604,Clothing,TV,73475
+1605,Appliances,Shirt,68158
+1606,Appliances,TV,21116
+1607,Appliances,TV,2808
+1608,Clothing,Table,75025
+1609,Appliances,Chair,32883
+1610,Clothing,Shirt,12248
+1611,Electronics,Washing Machine,53963
+1612,Electronics,Mobile,54532
+1613,Furniture,Table,14902
+1614,Clothing,Chair,21210
+1615,Appliances,Washing Machine,41438
+1616,Furniture,Shirt,78558
+1617,Clothing,Table,51853
+1618,Clothing,Chair,15871
+1619,Electronics,Mobile,22316
+1620,Furniture,Chair,43681
+1621,Furniture,Chair,40660
+1622,Appliances,Mobile,68238
+1623,Electronics,TV,21981
+1624,Clothing,TV,49887
+1625,Electronics,Table,37661
+1626,Clothing,Chair,50919
+1627,Furniture,Mobile,10207
+1628,Electronics,Table,11037
+1629,Appliances,Mobile,56670
+1630,Clothing,Laptop,13852
+1631,Furniture,Shirt,42748
+1632,Electronics,Table,67233
+1633,Appliances,Laptop,28252
+1634,Electronics,TV,6981
+1635,Clothing,Shirt,59561
+1636,Appliances,Chair,2128
+1637,Clothing,Shirt,78444
+1638,Furniture,Shirt,43011
+1639,Appliances,Chair,9235
+1640,Electronics,Chair,57798
+1641,Furniture,Table,77405
+1642,Electronics,Shirt,67029
+1643,Furniture,Washing Machine,63650
+1644,Electronics,Table,13668
+1645,Clothing,Table,13078
+1646,Clothing,Washing Machine,70462
+1647,Furniture,Table,69551
+1648,Furniture,TV,6153
+1649,Appliances,Laptop,61645
+1650,Furniture,Washing Machine,63561
+1651,Furniture,Washing Machine,37679
+1652,Appliances,Shirt,13853
+1653,Furniture,Laptop,28800
+1654,Electronics,Washing Machine,55498
+1655,Clothing,Shirt,61874
+1656,Appliances,Washing Machine,47882
+1657,Appliances,Laptop,57502
+1658,Furniture,Mobile,77539
+1659,Clothing,Mobile,17039
+1660,Appliances,TV,9620
+1661,Electronics,Mobile,40155
+1662,Furniture,Laptop,43495
+1663,Clothing,Chair,71492
+1664,Furniture,Table,42337
+1665,Furniture,Shirt,77223
+1666,Electronics,Washing Machine,50971
+1667,Electronics,Shirt,856
+1668,Electronics,Laptop,60836
+1669,Appliances,Table,59789
+1670,Clothing,Laptop,28455
+1671,Appliances,Washing Machine,73201
+1672,Furniture,Chair,26936
+1673,Clothing,Laptop,47457
+1674,Clothing,Table,42800
+1675,Furniture,TV,34287
+1676,Furniture,Table,6945
+1677,Appliances,Washing Machine,46139
+1678,Electronics,Shirt,9679
+1679,Electronics,TV,34341
+1680,Furniture,Mobile,9052
+1681,Electronics,Washing Machine,78837
+1682,Clothing,TV,36275
+1683,Appliances,TV,65077
+1684,Electronics,Washing Machine,20441
+1685,Furniture,Shirt,50521
+1686,Furniture,Mobile,64202
+1687,Electronics,Chair,39549
+1688,Furniture,Laptop,17760
+1689,Furniture,Table,53416
+1690,Clothing,Laptop,67855
+1691,Appliances,Laptop,29650
+1692,Appliances,Table,66037
+1693,Electronics,Mobile,26768
+1694,Clothing,Table,5415
+1695,Clothing,Shirt,6671
+1696,Clothing,Mobile,68340
+1697,Clothing,Mobile,3502
+1698,Furniture,Washing Machine,31007
+1699,Electronics,Shirt,8427
+1700,Appliances,Chair,63811
+1701,Appliances,TV,20040
+1702,Clothing,Washing Machine,20198
+1703,Appliances,Chair,22209
+1704,Electronics,Mobile,5380
+1705,Appliances,TV,13225
+1706,Furniture,TV,67330
+1707,Clothing,Washing Machine,63523
+1708,Appliances,Laptop,5796
+1709,Electronics,Table,78743
+1710,Appliances,Table,53463
+1711,Electronics,Table,3958
+1712,Furniture,Chair,24305
+1713,Appliances,Table,36729
+1714,Clothing,Chair,71689
+1715,Electronics,Chair,63895
+1716,Furniture,Shirt,54483
+1717,Clothing,TV,3802
+1718,Furniture,Chair,28581
+1719,Appliances,Laptop,20287
+1720,Furniture,TV,64217
+1721,Furniture,Mobile,79032
+1722,Electronics,Laptop,26333
+1723,Electronics,Mobile,71153
+1724,Clothing,Laptop,62742
+1725,Clothing,Chair,14588
+1726,Electronics,Mobile,31376
+1727,Appliances,TV,57772
+1728,Furniture,Table,63699
+1729,Appliances,Laptop,15037
+1730,Appliances,Mobile,31308
+1731,Clothing,Table,58013
+1732,Electronics,Washing Machine,59161
+1733,Furniture,Shirt,24396
+1734,Appliances,Chair,8567
+1735,Appliances,Laptop,44894
+1736,Appliances,Laptop,15324
+1737,Appliances,TV,53437
+1738,Electronics,TV,32569
+1739,Appliances,Washing Machine,57042
+1740,Clothing,Mobile,78136
+1741,Electronics,Laptop,45743
+1742,Furniture,Laptop,68726
+1743,Appliances,Shirt,38424
+1744,Electronics,Laptop,63830
+1745,Electronics,Shirt,55324
+1746,Appliances,Shirt,36175
+1747,Electronics,Laptop,13721
+1748,Appliances,Washing Machine,39039
+1749,Clothing,Shirt,34809
+1750,Clothing,Chair,14289
+1751,Electronics,Laptop,27579
+1752,Clothing,Washing Machine,45674
+1753,Electronics,Table,16226
+1754,Clothing,Shirt,8035
+1755,Furniture,Laptop,37840
+1756,Appliances,Mobile,4562
+1757,Furniture,Washing Machine,9272
+1758,Electronics,Mobile,40369
+1759,Appliances,Chair,29036
+1760,Furniture,Table,15936
+1761,Appliances,Mobile,43783
+1762,Clothing,Shirt,33165
+1763,Appliances,Laptop,62031
+1764,Furniture,Washing Machine,20910
+1765,Furniture,Shirt,35683
+1766,Furniture,Table,20435
+1767,Electronics,Washing Machine,75798
+1768,Furniture,Shirt,70402
+1769,Furniture,TV,68390
+1770,Electronics,Shirt,1456
+1771,Clothing,Table,41718
+1772,Furniture,TV,69654
+1773,Appliances,Mobile,79269
+1774,Clothing,Chair,51107
+1775,Clothing,TV,29942
+1776,Appliances,Washing Machine,28457
+1777,Appliances,Laptop,21438
+1778,Electronics,Washing Machine,42339
+1779,Furniture,TV,57205
+1780,Appliances,Chair,77499
+1781,Electronics,TV,79999
+1782,Electronics,Mobile,62470
+1783,Clothing,Laptop,69029
+1784,Electronics,Laptop,74462
+1785,Electronics,Shirt,18705
+1786,Electronics,Mobile,60741
+1787,Clothing,Washing Machine,13940
+1788,Appliances,Laptop,68547
+1789,Electronics,Washing Machine,71985
+1790,Furniture,Washing Machine,75974
+1791,Clothing,Mobile,66569
+1792,Appliances,Chair,37028
+1793,Electronics,Shirt,35963
+1794,Clothing,Chair,77151
+1795,Appliances,Washing Machine,73187
+1796,Appliances,Shirt,32193
+1797,Furniture,Mobile,26679
+1798,Electronics,Chair,26651
+1799,Furniture,TV,9806
+1800,Clothing,Washing Machine,27787
+1801,Electronics,Laptop,24785
+1802,Clothing,Laptop,22079
+1803,Clothing,TV,30430
+1804,Electronics,Table,64421
+1805,Appliances,Table,10615
+1806,Clothing,Table,15949
+1807,Clothing,Chair,21556
+1808,Electronics,Shirt,79502
+1809,Appliances,TV,67933
+1810,Furniture,Laptop,33113
+1811,Electronics,Laptop,12926
+1812,Clothing,Chair,10781
+1813,Electronics,Laptop,60127
+1814,Furniture,Laptop,57164
+1815,Furniture,Washing Machine,52757
+1816,Clothing,Laptop,16090
+1817,Appliances,Washing Machine,58665
+1818,Furniture,Table,67272
+1819,Electronics,Mobile,36616
+1820,Appliances,Washing Machine,73769
+1821,Furniture,Shirt,77995
+1822,Electronics,TV,37584
+1823,Electronics,Laptop,26709
+1824,Clothing,Table,11314
+1825,Clothing,Mobile,62926
+1826,Electronics,Mobile,70685
+1827,Clothing,Table,19692
+1828,Clothing,Table,16993
+1829,Furniture,Mobile,16525
+1830,Appliances,Mobile,65671
+1831,Furniture,Laptop,74171
+1832,Appliances,TV,28007
+1833,Furniture,Washing Machine,6341
+1834,Electronics,Washing Machine,66488
+1835,Clothing,Mobile,61367
+1836,Furniture,Mobile,57574
+1837,Appliances,Shirt,25182
+1838,Clothing,TV,54915
+1839,Clothing,TV,33404
+1840,Furniture,Chair,42252
+1841,Clothing,Mobile,20396
+1842,Appliances,Washing Machine,15001
+1843,Furniture,Laptop,47227
+1844,Appliances,Chair,10355
+1845,Electronics,Washing Machine,73268
+1846,Electronics,Laptop,58258
+1847,Clothing,TV,57620
+1848,Clothing,TV,12202
+1849,Appliances,Chair,23407
+1850,Electronics,Chair,25272
+1851,Appliances,Chair,24855
+1852,Clothing,Chair,31371
+1853,Appliances,Chair,5296
+1854,Clothing,Chair,66758
+1855,Electronics,Table,59919
+1856,Furniture,TV,56879
+1857,Appliances,Laptop,77274
+1858,Clothing,Washing Machine,52546
+1859,Furniture,Mobile,62053
+1860,Furniture,Washing Machine,79164
+1861,Electronics,Table,75375
+1862,Clothing,Table,27380
+1863,Appliances,Shirt,37376
+1864,Furniture,Chair,54487
+1865,Clothing,Table,28341
+1866,Clothing,Washing Machine,19485
+1867,Furniture,Table,34476
+1868,Electronics,Washing Machine,49901
+1869,Clothing,Chair,65989
+1870,Electronics,Chair,47218
+1871,Furniture,Table,65031
+1872,Furniture,TV,65739
+1873,Electronics,Mobile,49898
+1874,Electronics,Chair,49347
+1875,Electronics,Laptop,55434
+1876,Appliances,Laptop,48428
+1877,Electronics,Shirt,30498
+1878,Electronics,Chair,4241
+1879,Electronics,TV,10679
+1880,Appliances,TV,42832
+1881,Clothing,Table,3807
+1882,Appliances,Chair,7277
+1883,Clothing,Table,53534
+1884,Electronics,Washing Machine,47977
+1885,Electronics,Mobile,5518
+1886,Appliances,Mobile,44500
+1887,Appliances,Washing Machine,53811
+1888,Furniture,Washing Machine,71161
+1889,Appliances,Washing Machine,74067
+1890,Appliances,Mobile,50879
+1891,Electronics,Chair,2031
+1892,Electronics,Laptop,7242
+1893,Electronics,TV,4180
+1894,Appliances,TV,14031
+1895,Furniture,Table,73311
+1896,Electronics,Laptop,20681
+1897,Furniture,Table,39559
+1898,Furniture,Mobile,16103
+1899,Appliances,Chair,51756
+1900,Appliances,Laptop,62199
+1901,Electronics,Washing Machine,46937
+1902,Clothing,Washing Machine,18391
+1903,Appliances,Washing Machine,49413
+1904,Furniture,Shirt,18787
+1905,Appliances,Shirt,58272
+1906,Appliances,Shirt,33022
+1907,Furniture,TV,43116
+1908,Appliances,Laptop,30631
+1909,Appliances,Shirt,2801
+1910,Electronics,Shirt,54523
+1911,Furniture,Chair,45871
+1912,Clothing,Chair,75549
+1913,Clothing,Washing Machine,69870
+1914,Clothing,Laptop,42650
+1915,Appliances,Washing Machine,4184
+1916,Furniture,Table,54098
+1917,Clothing,Table,27165
+1918,Appliances,Laptop,13189
+1919,Clothing,Table,54138
+1920,Electronics,Mobile,79443
+1921,Appliances,Mobile,49425
+1922,Clothing,Mobile,47781
+1923,Appliances,Table,68896
+1924,Furniture,Chair,40722
+1925,Appliances,Mobile,75476
+1926,Furniture,Washing Machine,73208
+1927,Clothing,Shirt,44026
+1928,Electronics,Chair,4909
+1929,Clothing,Laptop,77090
+1930,Clothing,Table,34127
+1931,Furniture,Washing Machine,35470
+1932,Clothing,Laptop,15760
+1933,Appliances,Table,74621
+1934,Furniture,TV,3643
+1935,Electronics,Table,33916
+1936,Appliances,Washing Machine,57470
+1937,Electronics,TV,32905
+1938,Clothing,Table,27995
+1939,Electronics,Table,34125
+1940,Clothing,Shirt,39512
+1941,Appliances,Table,7221
+1942,Appliances,Chair,26034
+1943,Furniture,Mobile,48357
+1944,Appliances,TV,51334
+1945,Clothing,Washing Machine,13927
+1946,Furniture,Chair,22647
+1947,Clothing,Washing Machine,71460
+1948,Electronics,Chair,65658
+1949,Furniture,Shirt,40106
+1950,Clothing,Table,40961
+1951,Clothing,Shirt,18623
+1952,Appliances,TV,44616
+1953,Furniture,Table,46823
+1954,Clothing,TV,12565
+1955,Appliances,TV,3186
+1956,Electronics,TV,50583
+1957,Furniture,Shirt,1842
+1958,Furniture,Chair,72100
+1959,Furniture,Table,6714
+1960,Furniture,Shirt,32356
+1961,Clothing,TV,71107
+1962,Electronics,Mobile,76850
+1963,Appliances,Washing Machine,29260
+1964,Clothing,TV,72256
+1965,Clothing,Table,78194
+1966,Furniture,TV,27242
+1967,Clothing,TV,23845
+1968,Electronics,Laptop,41426
+1969,Clothing,Chair,2234
+1970,Clothing,TV,76305
+1971,Appliances,Chair,43530
+1972,Clothing,TV,58905
+1973,Electronics,Table,23023
+1974,Furniture,Shirt,40683
+1975,Furniture,Shirt,57361
+1976,Electronics,Chair,63082
+1977,Furniture,Laptop,39185
+1978,Furniture,Chair,40379
+1979,Clothing,Laptop,19005
+1980,Electronics,Chair,33850
+1981,Appliances,Chair,29444
+1982,Clothing,Laptop,59347
+1983,Electronics,Washing Machine,20280
+1984,Clothing,TV,73565
+1985,Electronics,Mobile,76242
+1986,Furniture,TV,58791
+1987,Appliances,Shirt,31204
+1988,Clothing,Laptop,47610
+1989,Furniture,Mobile,36043
+1990,Electronics,Shirt,29672
+1991,Clothing,TV,33071
+1992,Appliances,TV,24668
+1993,Appliances,Chair,65478
+1994,Clothing,Washing Machine,35745
+1995,Furniture,Laptop,72726
+1996,Appliances,Washing Machine,51031
+1997,Clothing,Laptop,41066
+1998,Clothing,TV,3605
+1999,Clothing,Table,39291
+2000,Electronics,Laptop,20917
+2001,Appliances,Mobile,61175
+2002,Clothing,Table,65845
+2003,Electronics,Chair,70993
+2004,Electronics,TV,26960
+2005,Electronics,Shirt,32887
+2006,Furniture,Laptop,24764
+2007,Furniture,TV,25525
+2008,Clothing,Mobile,49450
+2009,Furniture,Shirt,7673
+2010,Appliances,Chair,70467
+2011,Appliances,Mobile,41112
+2012,Clothing,Chair,17276
+2013,Clothing,TV,68051
+2014,Appliances,Laptop,11288
+2015,Clothing,Shirt,29594
+2016,Clothing,Shirt,55346
+2017,Clothing,Shirt,69357
+2018,Furniture,Washing Machine,33514
+2019,Clothing,Chair,52251
+2020,Clothing,Shirt,37328
+2021,Electronics,TV,26221
+2022,Electronics,Washing Machine,46198
+2023,Clothing,Shirt,67870
+2024,Furniture,Chair,35501
+2025,Electronics,Washing Machine,30656
+2026,Electronics,Laptop,31834
+2027,Clothing,Mobile,8710
+2028,Furniture,Laptop,19843
+2029,Clothing,Chair,37085
+2030,Electronics,Shirt,19025
+2031,Furniture,Table,30550
+2032,Clothing,Mobile,74355
+2033,Appliances,Shirt,43822
+2034,Electronics,Washing Machine,57833
+2035,Clothing,Mobile,57635
+2036,Furniture,Mobile,27104
+2037,Appliances,Shirt,45006
+2038,Clothing,Laptop,57822
+2039,Clothing,Chair,77451
+2040,Electronics,TV,20949
+2041,Clothing,TV,68594
+2042,Appliances,Laptop,15307
+2043,Clothing,Chair,72683
+2044,Electronics,Table,2803
+2045,Appliances,Laptop,31511
+2046,Appliances,Shirt,77584
+2047,Electronics,Table,79488
+2048,Furniture,Chair,32123
+2049,Appliances,Mobile,62024
+2050,Furniture,Table,19623
+2051,Appliances,Table,44768
+2052,Appliances,Shirt,44949
+2053,Electronics,Chair,71957
+2054,Clothing,Chair,7600
+2055,Appliances,Shirt,60866
+2056,Clothing,Laptop,8457
+2057,Appliances,Laptop,45862
+2058,Furniture,Chair,47863
+2059,Clothing,Table,68260
+2060,Furniture,Shirt,57570
+2061,Clothing,Washing Machine,65690
+2062,Clothing,Laptop,25802
+2063,Furniture,Chair,74427
+2064,Electronics,Washing Machine,24220
+2065,Furniture,Washing Machine,17317
+2066,Electronics,Shirt,63428
+2067,Electronics,Washing Machine,78084
+2068,Clothing,Washing Machine,2384
+2069,Furniture,Mobile,37449
+2070,Appliances,Laptop,70453
+2071,Appliances,Washing Machine,32227
+2072,Furniture,Washing Machine,27796
+2073,Appliances,Shirt,21673
+2074,Electronics,Chair,5983
+2075,Furniture,TV,48876
+2076,Electronics,Chair,16313
+2077,Clothing,TV,7262
+2078,Furniture,Mobile,24152
+2079,Appliances,Washing Machine,77088
+2080,Appliances,Mobile,52547
+2081,Electronics,Shirt,15654
+2082,Clothing,TV,50046
+2083,Appliances,Shirt,58633
+2084,Appliances,Chair,63637
+2085,Clothing,TV,23360
+2086,Electronics,Laptop,48676
+2087,Electronics,Table,41825
+2088,Clothing,Table,5412
+2089,Clothing,TV,64493
+2090,Electronics,Mobile,6301
+2091,Furniture,Chair,40356
+2092,Electronics,Shirt,40704
+2093,Furniture,Table,29401
+2094,Furniture,Washing Machine,7505
+2095,Furniture,Laptop,26861
+2096,Electronics,Chair,23255
+2097,Clothing,Mobile,26807
+2098,Furniture,Shirt,26007
+2099,Clothing,Chair,5291
+2100,Clothing,Shirt,63544
+2101,Appliances,Laptop,53762
+2102,Clothing,TV,3243
+2103,Electronics,Chair,15546
+2104,Electronics,TV,37258
+2105,Furniture,Mobile,62561
+2106,Electronics,Washing Machine,32860
+2107,Furniture,Chair,20366
+2108,Electronics,Mobile,51474
+2109,Furniture,TV,43682
+2110,Electronics,TV,78824
+2111,Electronics,Washing Machine,50997
+2112,Furniture,Table,34143
+2113,Clothing,Chair,2915
+2114,Appliances,Washing Machine,49200
+2115,Electronics,TV,75003
+2116,Clothing,Table,37772
+2117,Appliances,Shirt,27908
+2118,Appliances,TV,14481
+2119,Electronics,Shirt,24678
+2120,Clothing,Chair,29678
+2121,Electronics,Chair,45485
+2122,Furniture,Laptop,29261
+2123,Furniture,Chair,17248
+2124,Appliances,Chair,26902
+2125,Furniture,Washing Machine,46204
+2126,Clothing,Mobile,51611
+2127,Furniture,Laptop,37403
+2128,Furniture,Chair,64161
+2129,Clothing,Washing Machine,63462
+2130,Clothing,TV,15419
+2131,Furniture,Shirt,13113
+2132,Clothing,TV,20472
+2133,Electronics,Shirt,9416
+2134,Furniture,Washing Machine,29454
+2135,Appliances,Shirt,61087
+2136,Clothing,Mobile,53179
+2137,Clothing,Table,25289
+2138,Electronics,Chair,51658
+2139,Electronics,Shirt,2106
+2140,Appliances,Table,63888
+2141,Electronics,Mobile,16836
+2142,Electronics,Washing Machine,14854
+2143,Appliances,Table,48270
+2144,Furniture,Mobile,69201
+2145,Electronics,Table,40805
+2146,Furniture,TV,5672
+2147,Appliances,Washing Machine,54612
+2148,Electronics,Chair,27552
+2149,Clothing,TV,2046
+2150,Furniture,TV,78428
+2151,Appliances,Laptop,24573
+2152,Clothing,TV,5328
+2153,Electronics,Washing Machine,64007
+2154,Electronics,Shirt,65670
+2155,Furniture,Table,30027
+2156,Electronics,Chair,67023
+2157,Clothing,Laptop,78965
+2158,Furniture,TV,57066
+2159,Furniture,Mobile,72325
+2160,Electronics,Chair,11253
+2161,Appliances,Washing Machine,17258
+2162,Clothing,Table,13547
+2163,Electronics,TV,25122
+2164,Appliances,Laptop,66535
+2165,Furniture,TV,35660
+2166,Furniture,Chair,65605
+2167,Electronics,Shirt,62728
+2168,Clothing,Laptop,38419
+2169,Electronics,Shirt,68069
+2170,Electronics,Laptop,26245
+2171,Furniture,Chair,4363
+2172,Clothing,Shirt,48273
+2173,Electronics,TV,58089
+2174,Appliances,Table,36680
+2175,Appliances,Shirt,75912
+2176,Clothing,TV,66339
+2177,Furniture,Mobile,26016
+2178,Furniture,Chair,28276
+2179,Clothing,Mobile,1033
+2180,Electronics,Laptop,76843
+2181,Electronics,Laptop,2971
+2182,Appliances,Shirt,72217
+2183,Appliances,Table,41350
+2184,Clothing,Shirt,45237
+2185,Furniture,Chair,4258
+2186,Clothing,TV,17836
+2187,Electronics,Chair,64243
+2188,Electronics,Washing Machine,30701
+2189,Clothing,Table,45297
+2190,Electronics,Chair,63395
+2191,Electronics,Laptop,26574
+2192,Appliances,Table,46112
+2193,Electronics,Washing Machine,72394
+2194,Appliances,Washing Machine,28367
+2195,Furniture,Shirt,20459
+2196,Clothing,TV,11791
+2197,Electronics,Laptop,34181
+2198,Appliances,Shirt,19921
+2199,Appliances,TV,29080
+2200,Clothing,Chair,36547
+2201,Appliances,Laptop,62928
+2202,Electronics,Washing Machine,21969
+2203,Appliances,Table,53145
+2204,Appliances,Chair,2522
+2205,Furniture,Laptop,71796
+2206,Electronics,TV,49626
+2207,Clothing,Chair,66986
+2208,Appliances,Table,48346
+2209,Appliances,Washing Machine,9554
+2210,Electronics,Laptop,79514
+2211,Electronics,Shirt,10322
+2212,Appliances,Washing Machine,59886
+2213,Electronics,TV,53716
+2214,Clothing,TV,42047
+2215,Electronics,Laptop,48524
+2216,Clothing,Chair,59114
+2217,Clothing,Shirt,44938
+2218,Electronics,Shirt,9374
+2219,Clothing,Mobile,18211
+2220,Electronics,Laptop,77519
+2221,Electronics,Laptop,79828
+2222,Appliances,Washing Machine,8985
+2223,Appliances,Mobile,42317
+2224,Furniture,Shirt,77067
+2225,Furniture,TV,70385
+2226,Electronics,Mobile,60335
+2227,Clothing,Mobile,57824
+2228,Electronics,Mobile,26264
+2229,Appliances,Table,73909
+2230,Furniture,Shirt,76039
+2231,Electronics,Chair,74897
+2232,Clothing,Laptop,42371
+2233,Clothing,Chair,26655
+2234,Electronics,TV,34990
+2235,Furniture,Chair,21138
+2236,Furniture,Chair,33165
+2237,Electronics,Chair,64746
+2238,Clothing,Table,38684
+2239,Furniture,Washing Machine,44014
+2240,Furniture,Shirt,75839
+2241,Furniture,Table,58229
+2242,Appliances,Laptop,56412
+2243,Electronics,Shirt,39729
+2244,Furniture,Mobile,75821
+2245,Furniture,Washing Machine,78184
+2246,Electronics,Laptop,24650
+2247,Appliances,TV,33441
+2248,Clothing,Mobile,9050
+2249,Clothing,Table,43149
+2250,Electronics,Chair,1442
+2251,Furniture,Laptop,37797
+2252,Furniture,TV,33696
+2253,Clothing,Chair,12343
+2254,Clothing,Chair,16159
+2255,Electronics,Chair,67980
+2256,Appliances,Washing Machine,68391
+2257,Electronics,Mobile,47237
+2258,Electronics,Chair,59258
+2259,Electronics,TV,33015
+2260,Appliances,Laptop,36496
+2261,Electronics,Washing Machine,57547
+2262,Electronics,Mobile,27497
+2263,Electronics,Laptop,70299
+2264,Furniture,Washing Machine,77103
+2265,Appliances,Washing Machine,48601
+2266,Furniture,TV,11932
+2267,Furniture,Shirt,37311
+2268,Clothing,TV,31804
+2269,Electronics,Mobile,16642
+2270,Furniture,Shirt,73715
+2271,Electronics,Shirt,56174
+2272,Electronics,TV,27200
+2273,Electronics,Shirt,1068
+2274,Furniture,Chair,2710
+2275,Clothing,Laptop,60808
+2276,Appliances,Table,64384
+2277,Clothing,Chair,15885
+2278,Electronics,Shirt,28127
+2279,Clothing,Table,44587
+2280,Clothing,Laptop,13330
+2281,Clothing,TV,68619
+2282,Appliances,Table,56403
+2283,Clothing,Table,28305
+2284,Appliances,Mobile,77145
+2285,Furniture,Mobile,24133
+2286,Clothing,TV,61276
+2287,Electronics,Mobile,32553
+2288,Furniture,Table,77156
+2289,Appliances,TV,43375
+2290,Appliances,Table,7944
+2291,Clothing,Washing Machine,11146
+2292,Appliances,Washing Machine,71439
+2293,Clothing,Shirt,11332
+2294,Electronics,Mobile,57610
+2295,Electronics,Shirt,76718
+2296,Furniture,Washing Machine,3752
+2297,Appliances,Chair,6440
+2298,Electronics,Washing Machine,36815
+2299,Appliances,Washing Machine,12917
+2300,Electronics,Chair,27404
+2301,Furniture,Chair,26955
+2302,Clothing,Laptop,40274
+2303,Clothing,Table,67511
+2304,Appliances,Table,49311
+2305,Electronics,TV,75385
+2306,Furniture,Shirt,4434
+2307,Furniture,Mobile,16410
+2308,Clothing,TV,21874
+2309,Electronics,Laptop,38053
+2310,Furniture,TV,68556
+2311,Electronics,Laptop,37368
+2312,Appliances,Laptop,43305
+2313,Furniture,Shirt,17661
+2314,Appliances,Laptop,58064
+2315,Clothing,Shirt,44350
+2316,Clothing,Shirt,11492
+2317,Electronics,Washing Machine,75857
+2318,Appliances,Laptop,64056
+2319,Clothing,TV,30913
+2320,Clothing,Mobile,41007
+2321,Furniture,Table,78465
+2322,Furniture,Laptop,76779
+2323,Furniture,TV,30552
+2324,Furniture,Table,39323
+2325,Electronics,Shirt,47643
+2326,Appliances,Chair,7350
+2327,Electronics,Mobile,16061
+2328,Furniture,Chair,11811
+2329,Appliances,TV,16830
+2330,Clothing,Laptop,26069
+2331,Furniture,Washing Machine,36788
+2332,Appliances,TV,60401
+2333,Appliances,Washing Machine,16125
+2334,Furniture,TV,25337
+2335,Electronics,Mobile,61233
+2336,Furniture,Laptop,37906
+2337,Appliances,Laptop,45305
+2338,Electronics,Laptop,20306
+2339,Electronics,Laptop,17371
+2340,Electronics,TV,53072
+2341,Electronics,Mobile,73649
+2342,Appliances,Mobile,56265
+2343,Appliances,Shirt,15615
+2344,Furniture,Mobile,60102
+2345,Appliances,TV,11898
+2346,Furniture,Washing Machine,38251
+2347,Clothing,Laptop,13166
+2348,Appliances,TV,35050
+2349,Furniture,Chair,17160
+2350,Electronics,Table,64577
+2351,Electronics,Mobile,75927
+2352,Appliances,Mobile,41957
+2353,Clothing,TV,30586
+2354,Electronics,Washing Machine,31296
+2355,Furniture,Washing Machine,16240
+2356,Furniture,Table,71398
+2357,Electronics,Washing Machine,4428
+2358,Electronics,TV,27617
+2359,Electronics,Mobile,54106
+2360,Clothing,Laptop,78574
+2361,Clothing,Laptop,19723
+2362,Appliances,Washing Machine,66313
+2363,Furniture,Table,70302
+2364,Appliances,Shirt,46758
+2365,Appliances,Laptop,61293
+2366,Furniture,Mobile,76610
+2367,Furniture,Shirt,54789
+2368,Furniture,Laptop,53856
+2369,Appliances,Table,34733
+2370,Clothing,Shirt,43223
+2371,Furniture,Washing Machine,62540
+2372,Electronics,Chair,32025
+2373,Clothing,Shirt,26337
+2374,Clothing,TV,32599
+2375,Clothing,Laptop,33517
+2376,Clothing,Mobile,1496
+2377,Furniture,Table,78202
+2378,Appliances,Laptop,43369
+2379,Electronics,Shirt,44621
+2380,Electronics,Chair,17287
+2381,Appliances,Washing Machine,70112
+2382,Appliances,Laptop,69999
+2383,Clothing,Table,74082
+2384,Furniture,Laptop,73992
+2385,Electronics,Washing Machine,39032
+2386,Clothing,Table,31596
+2387,Clothing,TV,44305
+2388,Furniture,Chair,13362
+2389,Electronics,Mobile,8931
+2390,Appliances,TV,44682
+2391,Clothing,Shirt,42147
+2392,Electronics,Washing Machine,38218
+2393,Electronics,Shirt,28290
+2394,Clothing,Shirt,2804
+2395,Electronics,Laptop,75599
+2396,Furniture,Chair,49341
+2397,Electronics,Table,5771
+2398,Furniture,TV,52281
+2399,Clothing,Table,40065
+2400,Electronics,Table,8787
+2401,Furniture,Shirt,41798
+2402,Furniture,Laptop,26553
+2403,Electronics,TV,17991
+2404,Clothing,Washing Machine,24524
+2405,Appliances,TV,35655
+2406,Appliances,Chair,48793
+2407,Electronics,Table,33918
+2408,Electronics,Mobile,28594
+2409,Appliances,Washing Machine,23699
+2410,Clothing,Chair,18320
+2411,Furniture,Chair,37502
+2412,Appliances,Table,29604
+2413,Clothing,Mobile,44636
+2414,Appliances,Table,27854
+2415,Clothing,Washing Machine,27501
+2416,Appliances,Laptop,55705
+2417,Clothing,Washing Machine,18095
+2418,Clothing,Shirt,75642
+2419,Clothing,Mobile,10577
+2420,Furniture,Shirt,48888
+2421,Clothing,Shirt,8631
+2422,Appliances,Laptop,15650
+2423,Clothing,TV,73495
+2424,Clothing,TV,10882
+2425,Electronics,Shirt,41973
+2426,Clothing,Chair,28162
+2427,Clothing,Table,9002
+2428,Electronics,Shirt,17728
+2429,Furniture,TV,9473
+2430,Clothing,Washing Machine,40675
+2431,Electronics,Table,49385
+2432,Clothing,Washing Machine,30372
+2433,Furniture,Table,78697
+2434,Appliances,TV,9976
+2435,Clothing,Laptop,37599
+2436,Appliances,Table,33112
+2437,Electronics,Shirt,1985
+2438,Clothing,Shirt,26609
+2439,Electronics,Shirt,51768
+2440,Appliances,Mobile,71406
+2441,Clothing,Mobile,72866
+2442,Appliances,TV,40765
+2443,Electronics,Table,69603
+2444,Furniture,TV,67056
+2445,Furniture,Chair,78897
+2446,Furniture,Mobile,76170
+2447,Electronics,Washing Machine,6992
+2448,Furniture,TV,6659
+2449,Clothing,Table,33476
+2450,Furniture,Table,64634
+2451,Appliances,Mobile,40478
+2452,Clothing,Chair,9665
+2453,Appliances,Washing Machine,72863
+2454,Appliances,Shirt,45505
+2455,Appliances,Shirt,43901
+2456,Appliances,Shirt,27762
+2457,Clothing,Shirt,62840
+2458,Electronics,Mobile,40742
+2459,Clothing,Mobile,25457
+2460,Furniture,Shirt,43867
+2461,Furniture,TV,72942
+2462,Electronics,Laptop,46729
+2463,Furniture,Shirt,3562
+2464,Clothing,Shirt,43670
+2465,Furniture,TV,6625
+2466,Furniture,Mobile,11879
+2467,Appliances,Washing Machine,26282
+2468,Clothing,Laptop,55529
+2469,Appliances,Chair,71286
+2470,Electronics,Chair,55138
+2471,Clothing,Mobile,6493
+2472,Appliances,Washing Machine,37306
+2473,Clothing,Chair,45473
+2474,Furniture,Washing Machine,36667
+2475,Electronics,TV,73095
+2476,Furniture,TV,4372
+2477,Furniture,Washing Machine,41849
+2478,Clothing,Shirt,74498
+2479,Electronics,Laptop,45624
+2480,Clothing,Mobile,69057
+2481,Furniture,Washing Machine,956
+2482,Electronics,Shirt,41805
+2483,Electronics,Washing Machine,45011
+2484,Furniture,TV,62713
+2485,Clothing,Washing Machine,36724
+2486,Furniture,Shirt,38534
+2487,Furniture,Mobile,53525
+2488,Furniture,Laptop,62899
+2489,Clothing,TV,30534
+2490,Electronics,Washing Machine,32420
+2491,Appliances,Table,65982
+2492,Furniture,Shirt,5701
+2493,Electronics,TV,20641
+2494,Appliances,Shirt,9766
+2495,Electronics,Shirt,12732
+2496,Clothing,Laptop,20446
+2497,Appliances,Mobile,62431
+2498,Appliances,Chair,79320
+2499,Appliances,Washing Machine,23284
+2500,Furniture,Table,32204
+2501,Appliances,Chair,18940
+2502,Clothing,TV,78695
+2503,Clothing,Chair,76598
+2504,Appliances,Washing Machine,67402
+2505,Electronics,Washing Machine,33216
+2506,Furniture,Chair,42375
+2507,Electronics,Shirt,54895
+2508,Furniture,Shirt,49736
+2509,Furniture,Table,38299
+2510,Clothing,Laptop,75723
+2511,Furniture,Washing Machine,57489
+2512,Appliances,Shirt,18442
+2513,Furniture,Washing Machine,54827
+2514,Clothing,Mobile,39812
+2515,Clothing,Washing Machine,54261
+2516,Furniture,Mobile,70493
+2517,Furniture,Chair,53451
+2518,Furniture,Table,14828
+2519,Electronics,Mobile,18668
+2520,Appliances,Mobile,77024
+2521,Furniture,Laptop,13407
+2522,Appliances,Chair,8962
+2523,Clothing,Mobile,59229
+2524,Appliances,Mobile,45001
+2525,Furniture,Shirt,12562
+2526,Clothing,Chair,8839
+2527,Furniture,Washing Machine,28765
+2528,Appliances,Table,52170
+2529,Appliances,TV,9234
+2530,Electronics,TV,29440
+2531,Appliances,Shirt,35293
+2532,Clothing,Chair,868
+2533,Furniture,TV,15235
+2534,Appliances,Laptop,57331
+2535,Furniture,TV,10844
+2536,Electronics,Laptop,66815
+2537,Furniture,Table,10175
+2538,Furniture,Laptop,40934
+2539,Appliances,Shirt,12132
+2540,Appliances,Chair,52401
+2541,Furniture,Shirt,4669
+2542,Electronics,Shirt,55677
+2543,Clothing,Washing Machine,30133
+2544,Clothing,TV,56910
+2545,Clothing,Laptop,9767
+2546,Clothing,Chair,13585
+2547,Furniture,Laptop,45140
+2548,Furniture,Mobile,75267
+2549,Furniture,Mobile,52354
+2550,Furniture,Washing Machine,29360
+2551,Electronics,Shirt,50667
+2552,Furniture,TV,70658
+2553,Furniture,Mobile,59513
+2554,Furniture,Mobile,57796
+2555,Appliances,Laptop,57440
+2556,Clothing,Laptop,55909
+2557,Appliances,Table,5706
+2558,Electronics,Washing Machine,2773
+2559,Electronics,Mobile,55919
+2560,Clothing,Table,61772
+2561,Clothing,Laptop,54041
+2562,Furniture,Shirt,52163
+2563,Clothing,TV,56959
+2564,Electronics,Table,22451
+2565,Furniture,Shirt,63101
+2566,Electronics,Mobile,53390
+2567,Appliances,Table,17387
+2568,Furniture,Shirt,61850
+2569,Furniture,Chair,65757
+2570,Appliances,Washing Machine,66361
+2571,Electronics,Mobile,10272
+2572,Clothing,Chair,38155
+2573,Furniture,TV,76588
+2574,Clothing,Table,33819
+2575,Appliances,TV,41752
+2576,Electronics,Mobile,34871
+2577,Electronics,Table,29548
+2578,Electronics,Washing Machine,36060
+2579,Clothing,TV,13684
+2580,Clothing,TV,29890
+2581,Clothing,Washing Machine,13088
+2582,Clothing,Laptop,44818
+2583,Furniture,Chair,74520
+2584,Clothing,Washing Machine,33381
+2585,Appliances,Chair,12728
+2586,Furniture,Shirt,55326
+2587,Electronics,Shirt,69192
+2588,Clothing,Table,72378
+2589,Clothing,Chair,1133
+2590,Furniture,TV,54288
+2591,Electronics,Mobile,10583
+2592,Electronics,Laptop,8278
+2593,Appliances,Shirt,73811
+2594,Furniture,Chair,68839
+2595,Appliances,Shirt,40574
+2596,Furniture,Chair,10213
+2597,Furniture,Washing Machine,14556
+2598,Furniture,Mobile,6148
+2599,Electronics,Washing Machine,63147
+2600,Appliances,Chair,59386
+2601,Appliances,Shirt,32577
+2602,Clothing,Table,44444
+2603,Appliances,Washing Machine,36831
+2604,Clothing,Washing Machine,63707
+2605,Clothing,Mobile,49402
+2606,Electronics,TV,31681
+2607,Clothing,Shirt,55381
+2608,Furniture,Washing Machine,44725
+2609,Furniture,Washing Machine,45383
+2610,Electronics,Shirt,60100
+2611,Furniture,Laptop,25149
+2612,Furniture,Chair,18772
+2613,Appliances,Mobile,21655
+2614,Electronics,Washing Machine,27935
+2615,Furniture,TV,51041
+2616,Electronics,TV,37485
+2617,Electronics,Chair,5246
+2618,Furniture,Mobile,64136
+2619,Furniture,TV,27612
+2620,Clothing,Washing Machine,23574
+2621,Electronics,Table,38166
+2622,Electronics,TV,55830
+2623,Furniture,Laptop,46746
+2624,Clothing,Mobile,72980
+2625,Appliances,Table,10092
+2626,Furniture,Mobile,71899
+2627,Clothing,Shirt,76582
+2628,Electronics,Shirt,48875
+2629,Electronics,Shirt,793
+2630,Furniture,Mobile,43037
+2631,Clothing,Laptop,4768
+2632,Furniture,Shirt,73233
+2633,Electronics,Table,20942
+2634,Clothing,Washing Machine,5782
+2635,Clothing,Shirt,73231
+2636,Electronics,Shirt,28320
+2637,Electronics,Chair,41763
+2638,Appliances,Table,3451
+2639,Appliances,TV,21645
+2640,Electronics,Mobile,56670
+2641,Clothing,TV,75989
+2642,Electronics,Table,3216
+2643,Furniture,Chair,7466
+2644,Electronics,Shirt,3875
+2645,Clothing,TV,8643
+2646,Appliances,Table,34878
+2647,Electronics,Chair,30275
+2648,Appliances,Shirt,77945
+2649,Furniture,Laptop,56216
+2650,Clothing,Mobile,44924
+2651,Appliances,Shirt,49232
+2652,Furniture,Shirt,60795
+2653,Clothing,Washing Machine,41627
+2654,Clothing,Table,25604
+2655,Appliances,Laptop,19673
+2656,Appliances,TV,55135
+2657,Appliances,Shirt,8482
+2658,Clothing,Table,53629
+2659,Clothing,Shirt,12149
+2660,Clothing,Laptop,67388
+2661,Appliances,Chair,13612
+2662,Appliances,Laptop,53916
+2663,Furniture,TV,1617
+2664,Electronics,TV,76211
+2665,Furniture,Chair,74206
+2666,Electronics,Laptop,33726
+2667,Furniture,Table,1018
+2668,Appliances,Washing Machine,4731
+2669,Clothing,Mobile,26961
+2670,Electronics,TV,58977
+2671,Clothing,Washing Machine,8885
+2672,Electronics,Laptop,69725
+2673,Clothing,Shirt,56969
+2674,Furniture,Shirt,42407
+2675,Clothing,Chair,50901
+2676,Electronics,TV,37284
+2677,Appliances,TV,76598
+2678,Electronics,Table,22263
+2679,Clothing,Mobile,19532
+2680,Furniture,Mobile,8620
+2681,Electronics,Shirt,36648
+2682,Furniture,Table,47530
+2683,Appliances,Laptop,11731
+2684,Furniture,Mobile,6002
+2685,Furniture,Table,38946
+2686,Electronics,Shirt,59662
+2687,Furniture,Laptop,47237
+2688,Furniture,Table,5580
+2689,Furniture,Mobile,58422
+2690,Clothing,Washing Machine,55285
+2691,Furniture,Mobile,51681
+2692,Furniture,Mobile,63064
+2693,Furniture,Shirt,57984
+2694,Electronics,Shirt,50843
+2695,Electronics,Washing Machine,49017
+2696,Furniture,Laptop,29695
+2697,Furniture,TV,48090
+2698,Clothing,TV,20284
+2699,Furniture,Table,32408
+2700,Appliances,Shirt,50327
+2701,Furniture,Laptop,51731
+2702,Electronics,Laptop,55980
+2703,Electronics,Table,72069
+2704,Furniture,Laptop,33200
+2705,Electronics,TV,16146
+2706,Clothing,Chair,23522
+2707,Electronics,TV,29851
+2708,Appliances,Mobile,17825
+2709,Furniture,Chair,17306
+2710,Electronics,Table,62514
+2711,Electronics,TV,67370
+2712,Furniture,Washing Machine,67984
+2713,Electronics,Shirt,36558
+2714,Appliances,Washing Machine,12158
+2715,Furniture,Table,72532
+2716,Electronics,TV,25316
+2717,Clothing,TV,61722
+2718,Clothing,Table,44741
+2719,Furniture,Laptop,72711
+2720,Electronics,Mobile,14793
+2721,Clothing,Chair,56648
+2722,Appliances,Table,11093
+2723,Electronics,Washing Machine,4671
+2724,Appliances,Mobile,73982
+2725,Clothing,Mobile,12439
+2726,Furniture,Laptop,54675
+2727,Appliances,Washing Machine,55151
+2728,Clothing,Mobile,33027
+2729,Furniture,Washing Machine,2589
+2730,Electronics,Chair,50066
+2731,Clothing,Washing Machine,43740
+2732,Clothing,Mobile,64825
+2733,Electronics,TV,32768
+2734,Electronics,Washing Machine,12862
+2735,Electronics,Washing Machine,33903
+2736,Furniture,TV,53027
+2737,Furniture,Washing Machine,19335
+2738,Electronics,Mobile,17520
+2739,Furniture,Shirt,43985
+2740,Clothing,Chair,23417
+2741,Furniture,Washing Machine,54571
+2742,Clothing,Chair,16068
+2743,Clothing,Mobile,13426
+2744,Furniture,Table,18373
+2745,Electronics,Shirt,62551
+2746,Appliances,Washing Machine,12650
+2747,Appliances,Chair,53125
+2748,Furniture,Washing Machine,8414
+2749,Clothing,Laptop,62434
+2750,Appliances,Laptop,56771
+2751,Clothing,Mobile,24989
+2752,Clothing,Shirt,59004
+2753,Clothing,TV,9031
+2754,Clothing,Chair,61260
+2755,Appliances,Chair,71176
+2756,Furniture,TV,11274
+2757,Furniture,TV,31720
+2758,Clothing,Shirt,17823
+2759,Clothing,Washing Machine,41240
+2760,Furniture,Laptop,55467
+2761,Electronics,Washing Machine,3199
+2762,Clothing,Washing Machine,53077
+2763,Appliances,TV,8849
+2764,Appliances,Mobile,7226
+2765,Clothing,Table,62825
+2766,Clothing,Mobile,16565
+2767,Furniture,Mobile,74117
+2768,Electronics,Mobile,41924
+2769,Furniture,Shirt,60065
+2770,Electronics,Washing Machine,32127
+2771,Appliances,Washing Machine,13285
+2772,Furniture,Washing Machine,23852
+2773,Furniture,Washing Machine,67475
+2774,Clothing,Shirt,3536
+2775,Clothing,Shirt,47843
+2776,Appliances,Shirt,9013
+2777,Electronics,TV,47741
+2778,Electronics,Laptop,13915
+2779,Appliances,Chair,60828
+2780,Electronics,Laptop,61624
+2781,Clothing,Chair,54396
+2782,Appliances,Washing Machine,34411
+2783,Clothing,Shirt,6705
+2784,Appliances,Shirt,75907
+2785,Appliances,Laptop,23543
+2786,Electronics,Chair,32648
+2787,Furniture,Table,44138
+2788,Appliances,Mobile,61285
+2789,Electronics,Shirt,14043
+2790,Appliances,Shirt,77471
+2791,Electronics,Shirt,71873
+2792,Appliances,Chair,44750
+2793,Electronics,TV,60223
+2794,Appliances,Laptop,63211
+2795,Appliances,Laptop,18069
+2796,Appliances,Table,39390
+2797,Electronics,Chair,24543
+2798,Furniture,Mobile,36646
+2799,Appliances,Laptop,56797
+2800,Electronics,Washing Machine,41875
+2801,Clothing,TV,44405
+2802,Electronics,Washing Machine,17453
+2803,Electronics,Chair,4745
+2804,Furniture,Shirt,68102
+2805,Clothing,TV,16773
+2806,Clothing,Table,35237
+2807,Furniture,Mobile,11777
+2808,Furniture,Chair,35616
+2809,Appliances,Chair,6475
+2810,Appliances,Shirt,30434
+2811,Electronics,TV,78354
+2812,Electronics,Mobile,64935
+2813,Appliances,Laptop,36439
+2814,Clothing,Washing Machine,43970
+2815,Electronics,Laptop,43041
+2816,Electronics,Shirt,9594
+2817,Furniture,Table,38180
+2818,Appliances,Mobile,9680
+2819,Furniture,Laptop,2642
+2820,Electronics,Chair,31813
+2821,Appliances,Chair,30304
+2822,Clothing,Table,25234
+2823,Clothing,Table,6999
+2824,Furniture,Mobile,55301
+2825,Appliances,Laptop,37565
+2826,Electronics,Chair,11289
+2827,Clothing,Mobile,4256
+2828,Clothing,Mobile,33198
+2829,Clothing,Chair,69097
+2830,Electronics,Laptop,75260
+2831,Electronics,Washing Machine,4635
+2832,Clothing,Table,37976
+2833,Appliances,Shirt,24145
+2834,Appliances,Shirt,48610
+2835,Furniture,Shirt,44469
+2836,Appliances,TV,7261
+2837,Furniture,Laptop,4110
+2838,Furniture,Washing Machine,35360
+2839,Clothing,Washing Machine,35730
+2840,Furniture,Chair,59927
+2841,Appliances,Washing Machine,5925
+2842,Appliances,Shirt,63825
+2843,Appliances,Table,14873
+2844,Clothing,Mobile,77182
+2845,Furniture,Laptop,59716
+2846,Electronics,TV,30781
+2847,Furniture,Shirt,16550
+2848,Furniture,Table,2714
+2849,Clothing,Washing Machine,4334
+2850,Furniture,Mobile,78159
+2851,Appliances,Mobile,2186
+2852,Furniture,Shirt,40801
+2853,Clothing,Washing Machine,6964
+2854,Furniture,Table,16164
+2855,Clothing,TV,9648
+2856,Clothing,Washing Machine,34473
+2857,Clothing,Laptop,43136
+2858,Furniture,Mobile,67003
+2859,Electronics,Chair,5259
+2860,Clothing,Shirt,2651
+2861,Clothing,Mobile,28824
+2862,Appliances,Washing Machine,13069
+2863,Clothing,TV,43421
+2864,Furniture,Shirt,24822
+2865,Furniture,Washing Machine,35760
+2866,Electronics,Chair,40764
+2867,Appliances,Chair,41012
+2868,Clothing,Mobile,33715
+2869,Furniture,Washing Machine,6931
+2870,Appliances,Mobile,53431
+2871,Furniture,Table,56200
+2872,Clothing,Washing Machine,72541
+2873,Furniture,TV,11918
+2874,Appliances,Mobile,52344
+2875,Electronics,TV,42183
+2876,Clothing,Washing Machine,28255
+2877,Furniture,Shirt,23029
+2878,Appliances,Washing Machine,13940
+2879,Furniture,Laptop,29106
+2880,Furniture,Mobile,43683
+2881,Electronics,Washing Machine,43276
+2882,Electronics,Chair,12877
+2883,Clothing,Chair,76140
+2884,Clothing,Laptop,38482
+2885,Clothing,Washing Machine,18510
+2886,Clothing,Mobile,13730
+2887,Appliances,Shirt,40491
+2888,Clothing,TV,3971
+2889,Clothing,Mobile,31138
+2890,Furniture,TV,79065
+2891,Furniture,TV,7757
+2892,Appliances,TV,18985
+2893,Furniture,Chair,72942
+2894,Furniture,Table,55330
+2895,Appliances,Shirt,11397
+2896,Electronics,Washing Machine,7713
+2897,Furniture,Laptop,60009
+2898,Electronics,Laptop,4812
+2899,Electronics,TV,56429
+2900,Electronics,Washing Machine,45061
+2901,Appliances,Washing Machine,77492
+2902,Clothing,TV,6228
+2903,Appliances,Laptop,25110
+2904,Appliances,Laptop,30533
+2905,Clothing,Mobile,77713
+2906,Electronics,Laptop,51350
+2907,Clothing,TV,38933
+2908,Electronics,Chair,73090
+2909,Clothing,Laptop,68507
+2910,Electronics,Shirt,60392
+2911,Furniture,Laptop,12781
+2912,Electronics,Chair,14720
+2913,Clothing,Chair,5667
+2914,Furniture,Washing Machine,56522
+2915,Electronics,TV,10064
+2916,Furniture,TV,36884
+2917,Furniture,Laptop,19466
+2918,Appliances,Chair,29750
+2919,Clothing,Mobile,19603
+2920,Appliances,Table,69546
+2921,Clothing,Chair,18103
+2922,Electronics,Table,44052
+2923,Appliances,Shirt,76932
+2924,Furniture,Shirt,18166
+2925,Appliances,Laptop,16744
+2926,Appliances,Shirt,65206
+2927,Furniture,Shirt,37656
+2928,Clothing,Mobile,33812
+2929,Electronics,TV,45302
+2930,Electronics,Mobile,75939
+2931,Furniture,TV,27781
+2932,Clothing,Washing Machine,49232
+2933,Clothing,TV,33912
+2934,Appliances,TV,65020
+2935,Electronics,Shirt,5823
+2936,Clothing,Washing Machine,23717
+2937,Furniture,Laptop,43502
+2938,Electronics,Chair,61161
+2939,Furniture,Mobile,57328
+2940,Clothing,Laptop,2732
+2941,Appliances,Laptop,10284
+2942,Electronics,TV,30558
+2943,Clothing,Chair,70964
+2944,Clothing,Mobile,60594
+2945,Furniture,TV,27128
+2946,Electronics,TV,50057
+2947,Clothing,Mobile,3444
+2948,Appliances,Mobile,25250
+2949,Electronics,Washing Machine,79479
+2950,Furniture,Mobile,22921
+2951,Appliances,Table,5195
+2952,Clothing,TV,8467
+2953,Clothing,Chair,41569
+2954,Clothing,Mobile,57397
+2955,Clothing,Shirt,23639
+2956,Furniture,Chair,47032
+2957,Appliances,Chair,40250
+2958,Electronics,Table,21207
+2959,Clothing,Mobile,5339
+2960,Appliances,Chair,34014
+2961,Appliances,Shirt,16635
+2962,Appliances,TV,56286
+2963,Appliances,Mobile,9983
+2964,Furniture,Table,42118
+2965,Appliances,Washing Machine,10056
+2966,Furniture,Washing Machine,68388
+2967,Furniture,Washing Machine,16664
+2968,Clothing,Washing Machine,41127
+2969,Electronics,Laptop,64975
+2970,Electronics,Chair,40660
+2971,Appliances,Laptop,72989
+2972,Appliances,Shirt,75002
+2973,Electronics,Mobile,5405
+2974,Electronics,TV,64172
+2975,Furniture,Washing Machine,62723
+2976,Appliances,Mobile,51302
+2977,Electronics,Table,36748
+2978,Electronics,Chair,30451
+2979,Furniture,Table,23270
+2980,Clothing,Chair,5265
+2981,Furniture,Table,53635
+2982,Electronics,Shirt,79735
+2983,Appliances,Table,49137
+2984,Clothing,TV,69728
+2985,Furniture,Chair,67393
+2986,Clothing,Mobile,19827
+2987,Clothing,Shirt,38812
+2988,Furniture,Table,44316
+2989,Appliances,Shirt,26971
+2990,Electronics,Chair,35087
+2991,Electronics,Chair,60009
+2992,Appliances,Table,25712
+2993,Clothing,Mobile,67239
+2994,Appliances,Shirt,67429
+2995,Clothing,Washing Machine,1727
+2996,Furniture,TV,7245
+2997,Clothing,Laptop,8627
+2998,Electronics,Washing Machine,37980
+2999,Electronics,Table,14787
+3000,Clothing,Table,56931
+3001,Electronics,TV,66250
+3002,Appliances,Shirt,51593
+3003,Clothing,Chair,55304
+3004,Appliances,Shirt,5333
+3005,Electronics,TV,7713
+3006,Appliances,Mobile,11820
+3007,Clothing,TV,46328
+3008,Appliances,TV,79911
+3009,Appliances,Mobile,59298
+3010,Electronics,Table,3702
+3011,Electronics,Mobile,16424
+3012,Clothing,Laptop,68011
+3013,Clothing,TV,19973
+3014,Electronics,Mobile,21122
+3015,Furniture,Mobile,59173
+3016,Electronics,TV,45972
+3017,Furniture,Shirt,51215
+3018,Appliances,Shirt,60731
+3019,Clothing,Chair,6107
+3020,Appliances,Table,43246
+3021,Appliances,Mobile,34385
+3022,Electronics,Shirt,56820
+3023,Clothing,Shirt,77994
+3024,Furniture,Table,74029
+3025,Electronics,Mobile,40897
+3026,Electronics,Mobile,69675
+3027,Appliances,Mobile,32825
+3028,Furniture,Shirt,42106
+3029,Electronics,Shirt,67138
+3030,Clothing,Shirt,23983
+3031,Furniture,Chair,32253
+3032,Electronics,Mobile,14876
+3033,Appliances,Shirt,43398
+3034,Electronics,Washing Machine,5499
+3035,Furniture,Laptop,61534
+3036,Appliances,TV,58519
+3037,Electronics,TV,11941
+3038,Furniture,Shirt,76357
+3039,Furniture,Mobile,1909
+3040,Appliances,TV,26785
+3041,Appliances,Washing Machine,9024
+3042,Clothing,Table,19227
+3043,Clothing,Chair,62434
+3044,Electronics,Table,25604
+3045,Clothing,Chair,22590
+3046,Clothing,Table,24172
+3047,Appliances,Table,2317
+3048,Electronics,Laptop,28698
+3049,Furniture,Laptop,7509
+3050,Appliances,Laptop,27318
+3051,Furniture,Shirt,70284
+3052,Clothing,Table,47336
+3053,Clothing,Shirt,37479
+3054,Clothing,TV,70033
+3055,Furniture,Shirt,15900
+3056,Electronics,Chair,9678
+3057,Appliances,Laptop,50015
+3058,Clothing,Chair,60575
+3059,Clothing,Chair,67262
+3060,Electronics,Mobile,36713
+3061,Appliances,Washing Machine,11788
+3062,Electronics,Table,6619
+3063,Electronics,Washing Machine,35081
+3064,Clothing,Table,77752
+3065,Clothing,Chair,64444
+3066,Electronics,Shirt,76286
+3067,Furniture,Washing Machine,29087
+3068,Clothing,Mobile,60116
+3069,Appliances,Washing Machine,55043
+3070,Clothing,TV,36075
+3071,Furniture,Washing Machine,47649
+3072,Furniture,Mobile,58251
+3073,Electronics,Mobile,25089
+3074,Electronics,Laptop,66571
+3075,Furniture,TV,17137
+3076,Appliances,Table,56730
+3077,Electronics,Chair,39146
+3078,Furniture,Washing Machine,5084
+3079,Appliances,Washing Machine,20067
+3080,Appliances,Chair,57121
+3081,Furniture,Mobile,66140
+3082,Furniture,Shirt,49879
+3083,Appliances,Mobile,23515
+3084,Appliances,Washing Machine,51681
+3085,Furniture,Washing Machine,11619
+3086,Furniture,Shirt,66002
+3087,Clothing,Chair,50862
+3088,Appliances,Chair,35222
+3089,Electronics,Shirt,73526
+3090,Clothing,Shirt,69446
+3091,Clothing,TV,11081
+3092,Appliances,Table,66182
+3093,Appliances,Shirt,26061
+3094,Clothing,Mobile,52034
+3095,Appliances,Laptop,23820
+3096,Appliances,TV,19154
+3097,Electronics,Laptop,70737
+3098,Furniture,TV,28523
+3099,Clothing,Chair,77972
+3100,Appliances,Table,62187
+3101,Furniture,Washing Machine,46019
+3102,Furniture,Chair,54607
+3103,Furniture,Chair,29163
+3104,Appliances,TV,43065
+3105,Clothing,Chair,50049
+3106,Clothing,Laptop,27384
+3107,Appliances,Chair,79767
+3108,Appliances,Table,18350
+3109,Clothing,Laptop,940
+3110,Clothing,Table,10543
+3111,Clothing,TV,61395
+3112,Electronics,Laptop,21970
+3113,Furniture,TV,67027
+3114,Electronics,Shirt,73650
+3115,Electronics,Shirt,77220
+3116,Appliances,Table,73060
+3117,Furniture,Mobile,17027
+3118,Furniture,Mobile,45078
+3119,Clothing,Laptop,74557
+3120,Appliances,Mobile,59748
+3121,Appliances,Washing Machine,1283
+3122,Clothing,TV,58833
+3123,Clothing,Table,23334
+3124,Electronics,Laptop,15426
+3125,Clothing,TV,61042
+3126,Clothing,Mobile,31066
+3127,Appliances,Laptop,4063
+3128,Electronics,Washing Machine,75637
+3129,Furniture,Laptop,70636
+3130,Electronics,Laptop,61196
+3131,Appliances,Shirt,78138
+3132,Furniture,Shirt,42764
+3133,Electronics,TV,10350
+3134,Clothing,Chair,47413
+3135,Electronics,Chair,19671
+3136,Furniture,Chair,11101
+3137,Electronics,Chair,26081
+3138,Electronics,Table,53118
+3139,Electronics,Washing Machine,65758
+3140,Clothing,Shirt,52727
+3141,Appliances,Laptop,36193
+3142,Appliances,Shirt,36698
+3143,Appliances,TV,73209
+3144,Electronics,Washing Machine,22665
+3145,Furniture,Laptop,23811
+3146,Electronics,TV,55959
+3147,Electronics,Chair,36005
+3148,Appliances,Table,24621
+3149,Appliances,Laptop,37962
+3150,Clothing,Laptop,28526
+3151,Electronics,Mobile,49217
+3152,Clothing,Table,63609
+3153,Clothing,Table,46220
+3154,Clothing,Table,40822
+3155,Appliances,Washing Machine,12544
+3156,Clothing,Chair,77926
+3157,Electronics,Mobile,74280
+3158,Clothing,Washing Machine,48438
+3159,Appliances,TV,1810
+3160,Electronics,Chair,51058
+3161,Electronics,Shirt,53737
+3162,Furniture,Laptop,5174
+3163,Appliances,Mobile,22340
+3164,Furniture,Washing Machine,27512
+3165,Appliances,Mobile,47996
+3166,Appliances,Chair,18192
+3167,Appliances,TV,30299
+3168,Furniture,TV,48790
+3169,Clothing,Washing Machine,35621
+3170,Appliances,Shirt,78097
+3171,Electronics,TV,26370
+3172,Electronics,Washing Machine,17292
+3173,Appliances,Mobile,50923
+3174,Appliances,Laptop,55590
+3175,Appliances,Laptop,3383
+3176,Clothing,Laptop,73071
+3177,Appliances,Chair,7401
+3178,Clothing,Mobile,29662
+3179,Clothing,TV,7123
+3180,Appliances,Chair,17208
+3181,Appliances,Chair,61277
+3182,Clothing,TV,4573
+3183,Furniture,Laptop,15256
+3184,Clothing,Laptop,39223
+3185,Electronics,Laptop,22411
+3186,Appliances,Shirt,14965
+3187,Furniture,TV,10518
+3188,Furniture,Mobile,42608
+3189,Appliances,Mobile,29015
+3190,Furniture,TV,8443
+3191,Electronics,Laptop,53436
+3192,Appliances,Chair,54031
+3193,Clothing,Mobile,6513
+3194,Appliances,Washing Machine,1371
+3195,Electronics,Chair,57887
+3196,Furniture,TV,46584
+3197,Appliances,Chair,10914
+3198,Electronics,Shirt,31248
+3199,Clothing,Table,43894
+3200,Electronics,Mobile,5202
+3201,Appliances,Shirt,16885
+3202,Electronics,Washing Machine,76736
+3203,Clothing,Mobile,21377
+3204,Appliances,Shirt,28479
+3205,Furniture,Chair,56169
+3206,Appliances,TV,2289
+3207,Clothing,Mobile,43244
+3208,Clothing,Chair,38919
+3209,Appliances,Washing Machine,2671
+3210,Clothing,Chair,13445
+3211,Electronics,Shirt,61939
+3212,Electronics,TV,14956
+3213,Furniture,Laptop,71871
+3214,Appliances,TV,30677
+3215,Furniture,Chair,74744
+3216,Electronics,Laptop,17197
+3217,Furniture,Washing Machine,18244
+3218,Clothing,Washing Machine,19008
+3219,Appliances,Chair,34095
+3220,Appliances,Laptop,51328
+3221,Appliances,Chair,10839
+3222,Electronics,Shirt,16579
+3223,Clothing,Washing Machine,37046
+3224,Electronics,Laptop,28839
+3225,Clothing,Table,61173
+3226,Clothing,Table,15820
+3227,Appliances,Washing Machine,34728
+3228,Electronics,TV,60414
+3229,Furniture,Laptop,75005
+3230,Furniture,Chair,67599
+3231,Appliances,TV,58238
+3232,Electronics,TV,59364
+3233,Clothing,Shirt,50924
+3234,Appliances,Washing Machine,22010
+3235,Furniture,Washing Machine,38800
+3236,Furniture,Mobile,21940
+3237,Clothing,TV,25730
+3238,Electronics,TV,28666
+3239,Furniture,Shirt,55670
+3240,Electronics,Chair,67951
+3241,Electronics,Chair,74230
+3242,Furniture,Table,17296
+3243,Furniture,Mobile,53767
+3244,Appliances,TV,37359
+3245,Electronics,Chair,5040
+3246,Appliances,TV,15062
+3247,Electronics,Chair,51021
+3248,Furniture,Shirt,61777
+3249,Electronics,Table,59597
+3250,Appliances,Mobile,72856
+3251,Electronics,Mobile,69447
+3252,Furniture,Laptop,22054
+3253,Appliances,TV,76648
+3254,Electronics,Shirt,27805
+3255,Electronics,Washing Machine,30140
+3256,Electronics,Laptop,41937
+3257,Electronics,Mobile,2791
+3258,Clothing,TV,55328
+3259,Electronics,Table,21706
+3260,Furniture,Laptop,45399
+3261,Furniture,Table,13195
+3262,Appliances,Mobile,73618
+3263,Electronics,TV,38429
+3264,Clothing,Table,77915
+3265,Clothing,Laptop,48789
+3266,Furniture,Mobile,1850
+3267,Clothing,Mobile,45097
+3268,Furniture,Laptop,36135
+3269,Electronics,TV,53217
+3270,Appliances,Washing Machine,48128
+3271,Electronics,Laptop,59317
+3272,Clothing,Laptop,26723
+3273,Appliances,TV,50674
+3274,Appliances,Chair,48683
+3275,Furniture,Mobile,22107
+3276,Appliances,Chair,10914
+3277,Furniture,Chair,65984
+3278,Clothing,Chair,45877
+3279,Furniture,Table,75319
+3280,Electronics,Shirt,55296
+3281,Clothing,Laptop,19263
+3282,Electronics,Chair,47252
+3283,Clothing,Table,14489
+3284,Appliances,Table,73502
+3285,Clothing,Shirt,15701
+3286,Electronics,Mobile,77342
+3287,Clothing,Laptop,32060
+3288,Electronics,TV,64186
+3289,Appliances,Washing Machine,33757
+3290,Electronics,Laptop,19475
+3291,Furniture,Table,61684
+3292,Clothing,Laptop,50957
+3293,Electronics,Mobile,41097
+3294,Electronics,Laptop,35966
+3295,Electronics,Shirt,19724
+3296,Furniture,Table,73026
+3297,Appliances,Shirt,58016
+3298,Furniture,Table,10391
+3299,Appliances,Chair,64601
+3300,Furniture,Table,29461
+3301,Electronics,Mobile,23315
+3302,Furniture,Table,52825
+3303,Clothing,Laptop,19382
+3304,Appliances,TV,43495
+3305,Electronics,TV,78254
+3306,Appliances,TV,17004
+3307,Electronics,Washing Machine,17964
+3308,Electronics,Table,34704
+3309,Clothing,TV,63548
+3310,Furniture,Mobile,42312
+3311,Clothing,Shirt,11682
+3312,Appliances,Mobile,55806
+3313,Furniture,TV,11754
+3314,Appliances,Mobile,69677
+3315,Furniture,TV,23381
+3316,Clothing,Mobile,43457
+3317,Electronics,Laptop,4323
+3318,Appliances,Chair,31305
+3319,Appliances,Shirt,67980
+3320,Clothing,Washing Machine,32346
+3321,Clothing,Shirt,63801
+3322,Furniture,TV,72481
+3323,Appliances,Shirt,30243
+3324,Clothing,Chair,64733
+3325,Furniture,Chair,38409
+3326,Furniture,Chair,74051
+3327,Appliances,Laptop,39397
+3328,Furniture,Shirt,12517
+3329,Clothing,Shirt,25092
+3330,Clothing,Washing Machine,53494
+3331,Clothing,Table,2943
+3332,Appliances,Table,46265
+3333,Clothing,TV,3647
+3334,Electronics,Washing Machine,74430
+3335,Furniture,Washing Machine,8924
+3336,Electronics,Mobile,46226
+3337,Furniture,Shirt,46694
+3338,Appliances,Chair,46325
+3339,Clothing,Mobile,18656
+3340,Furniture,Laptop,33363
+3341,Furniture,Laptop,78963
+3342,Clothing,Washing Machine,25349
+3343,Appliances,Laptop,24823
+3344,Electronics,Washing Machine,20873
+3345,Appliances,Shirt,63297
+3346,Clothing,Table,10712
+3347,Electronics,Chair,47952
+3348,Clothing,Shirt,61414
+3349,Electronics,Laptop,27299
+3350,Furniture,Mobile,8377
+3351,Clothing,Laptop,35360
+3352,Clothing,TV,71534
+3353,Furniture,Chair,51536
+3354,Clothing,Laptop,71037
+3355,Electronics,Washing Machine,54177
+3356,Clothing,Laptop,74903
+3357,Appliances,Table,34901
+3358,Electronics,Shirt,10022
+3359,Clothing,Table,44435
+3360,Furniture,Laptop,15251
+3361,Appliances,Mobile,67302
+3362,Appliances,Laptop,66172
+3363,Furniture,Washing Machine,75159
+3364,Appliances,Washing Machine,40192
+3365,Appliances,Shirt,8860
+3366,Electronics,Shirt,48223
+3367,Clothing,Shirt,21389
+3368,Electronics,Shirt,28592
+3369,Furniture,Shirt,74783
+3370,Electronics,Washing Machine,58441
+3371,Appliances,Mobile,77073
+3372,Furniture,Table,56384
+3373,Clothing,Washing Machine,29395
+3374,Furniture,Washing Machine,53656
+3375,Furniture,Laptop,25901
+3376,Appliances,Table,26774
+3377,Electronics,Washing Machine,64109
+3378,Appliances,Shirt,2031
+3379,Appliances,Washing Machine,743
+3380,Electronics,Laptop,75418
+3381,Electronics,Laptop,24313
+3382,Appliances,Chair,5953
+3383,Clothing,Laptop,46644
+3384,Electronics,Laptop,79176
+3385,Clothing,Chair,27534
+3386,Appliances,Washing Machine,42441
+3387,Electronics,TV,508
+3388,Appliances,Laptop,5501
+3389,Electronics,Mobile,69739
+3390,Furniture,Chair,33380
+3391,Electronics,TV,26017
+3392,Appliances,TV,1842
+3393,Electronics,Chair,34033
+3394,Electronics,TV,47059
+3395,Appliances,Washing Machine,46067
+3396,Electronics,TV,1179
+3397,Furniture,TV,40367
+3398,Clothing,Laptop,47480
+3399,Clothing,Mobile,60306
+3400,Furniture,Washing Machine,35362
+3401,Furniture,Laptop,7809
+3402,Clothing,Washing Machine,9800
+3403,Furniture,TV,2640
+3404,Electronics,Chair,12192
+3405,Clothing,Chair,6183
+3406,Clothing,Laptop,75122
+3407,Clothing,Shirt,53865
+3408,Furniture,Washing Machine,47580
+3409,Electronics,TV,70288
+3410,Clothing,Laptop,69540
+3411,Furniture,TV,7860
+3412,Clothing,Table,12371
+3413,Furniture,Laptop,2359
+3414,Appliances,TV,51698
+3415,Electronics,Table,19630
+3416,Clothing,Chair,7899
+3417,Electronics,Mobile,65089
+3418,Clothing,Chair,70509
+3419,Electronics,Mobile,46827
+3420,Appliances,Washing Machine,45377
+3421,Electronics,Mobile,41193
+3422,Appliances,Washing Machine,46067
+3423,Clothing,Table,1544
+3424,Electronics,Washing Machine,5392
+3425,Furniture,Laptop,58943
+3426,Clothing,Laptop,63301
+3427,Appliances,TV,64409
+3428,Appliances,Laptop,41436
+3429,Appliances,Chair,24723
+3430,Clothing,Shirt,55452
+3431,Clothing,TV,58633
+3432,Electronics,Laptop,74711
+3433,Furniture,Washing Machine,64413
+3434,Appliances,Washing Machine,47743
+3435,Appliances,Washing Machine,62408
+3436,Electronics,Laptop,11259
+3437,Electronics,TV,28303
+3438,Furniture,Table,18088
+3439,Appliances,Table,12991
+3440,Clothing,Chair,79624
+3441,Clothing,Washing Machine,74790
+3442,Clothing,Washing Machine,7546
+3443,Appliances,Chair,3543
+3444,Clothing,Washing Machine,44519
+3445,Appliances,Mobile,29596
+3446,Clothing,TV,75807
+3447,Appliances,Chair,51008
+3448,Appliances,Shirt,8412
+3449,Clothing,Washing Machine,32272
+3450,Clothing,Chair,30878
+3451,Furniture,Mobile,11672
+3452,Appliances,Mobile,4526
+3453,Electronics,TV,25915
+3454,Appliances,Laptop,17927
+3455,Clothing,Washing Machine,54687
+3456,Appliances,Shirt,29227
+3457,Appliances,Shirt,38717
+3458,Appliances,TV,75138
+3459,Appliances,Mobile,31980
+3460,Furniture,Mobile,59307
+3461,Electronics,TV,71339
+3462,Furniture,Mobile,20001
+3463,Electronics,Laptop,79392
+3464,Electronics,Washing Machine,77745
+3465,Electronics,Chair,2555
+3466,Clothing,Laptop,61767
+3467,Appliances,Washing Machine,33281
+3468,Furniture,Mobile,50445
+3469,Electronics,Laptop,2649
+3470,Clothing,Table,14108
+3471,Electronics,Table,72882
+3472,Clothing,Mobile,2304
+3473,Clothing,Washing Machine,13141
+3474,Appliances,Washing Machine,14285
+3475,Appliances,Laptop,29474
+3476,Furniture,Table,61131
+3477,Electronics,Shirt,66795
+3478,Electronics,Washing Machine,69896
+3479,Electronics,Laptop,15359
+3480,Clothing,Laptop,18525
+3481,Furniture,Table,51464
+3482,Appliances,Mobile,51468
+3483,Appliances,Laptop,31227
+3484,Furniture,Mobile,46231
+3485,Appliances,Table,36453
+3486,Electronics,Laptop,66597
+3487,Clothing,Chair,66273
+3488,Electronics,Table,72014
+3489,Furniture,Table,11825
+3490,Appliances,Chair,46706
+3491,Furniture,Table,24351
+3492,Furniture,Chair,68243
+3493,Appliances,Chair,65531
+3494,Furniture,Table,71593
+3495,Electronics,Chair,77700
+3496,Furniture,Chair,19533
+3497,Clothing,Table,65255
+3498,Electronics,Chair,37981
+3499,Electronics,Mobile,6078
+3500,Furniture,Table,65217
+3501,Electronics,Table,74298
+3502,Furniture,Mobile,27992
+3503,Clothing,Washing Machine,61332
+3504,Furniture,TV,23059
+3505,Appliances,Laptop,50887
+3506,Furniture,Chair,46265
+3507,Electronics,Shirt,6890
+3508,Furniture,TV,12916
+3509,Furniture,Chair,71865
+3510,Appliances,TV,5694
+3511,Appliances,Shirt,46539
+3512,Electronics,Shirt,68876
+3513,Clothing,Shirt,46375
+3514,Clothing,Laptop,73215
+3515,Electronics,Chair,31265
+3516,Electronics,TV,55420
+3517,Electronics,Chair,33056
+3518,Clothing,Mobile,42775
+3519,Clothing,Mobile,27260
+3520,Clothing,TV,52820
+3521,Appliances,Mobile,40347
+3522,Furniture,Mobile,43669
+3523,Appliances,Shirt,54859
+3524,Appliances,Shirt,47648
+3525,Appliances,Table,21844
+3526,Furniture,Chair,36624
+3527,Clothing,Laptop,49636
+3528,Furniture,Chair,42286
+3529,Appliances,Table,49969
+3530,Furniture,Table,1266
+3531,Clothing,Chair,2978
+3532,Appliances,TV,20782
+3533,Appliances,Chair,62638
+3534,Electronics,Mobile,68469
+3535,Clothing,Table,22604
+3536,Appliances,Chair,34285
+3537,Appliances,Laptop,62895
+3538,Clothing,Laptop,48505
+3539,Appliances,Mobile,14401
+3540,Electronics,Shirt,2661
+3541,Furniture,Mobile,72055
+3542,Electronics,Chair,7611
+3543,Furniture,Laptop,63275
+3544,Electronics,TV,37621
+3545,Furniture,Table,78115
+3546,Electronics,Washing Machine,21839
+3547,Appliances,Laptop,48217
+3548,Furniture,Table,42773
+3549,Clothing,Laptop,65363
+3550,Clothing,Chair,16466
+3551,Electronics,Washing Machine,34427
+3552,Electronics,Washing Machine,51316
+3553,Electronics,Chair,46045
+3554,Furniture,Chair,24325
+3555,Appliances,Mobile,68305
+3556,Clothing,Table,5955
+3557,Electronics,TV,32847
+3558,Furniture,Table,58819
+3559,Furniture,Mobile,26622
+3560,Clothing,Table,16739
+3561,Clothing,Shirt,66011
+3562,Appliances,Washing Machine,33039
+3563,Clothing,Laptop,73606
+3564,Appliances,Washing Machine,74854
+3565,Appliances,Mobile,15561
+3566,Furniture,Table,4534
+3567,Furniture,Table,6587
+3568,Appliances,Laptop,17396
+3569,Electronics,TV,28688
+3570,Appliances,Laptop,2944
+3571,Clothing,Laptop,9501
+3572,Appliances,Shirt,52561
+3573,Appliances,Washing Machine,78723
+3574,Appliances,Mobile,28975
+3575,Electronics,Mobile,25578
+3576,Electronics,Mobile,78672
+3577,Appliances,Washing Machine,721
+3578,Clothing,Chair,73130
+3579,Furniture,Table,77863
+3580,Clothing,Shirt,62003
+3581,Furniture,Washing Machine,74197
+3582,Clothing,Mobile,39331
+3583,Electronics,Washing Machine,7522
+3584,Clothing,Shirt,30195
+3585,Appliances,Washing Machine,22345
+3586,Furniture,TV,44289
+3587,Clothing,Chair,56742
+3588,Clothing,TV,3945
+3589,Clothing,Laptop,61281
+3590,Electronics,TV,78674
+3591,Electronics,Shirt,57633
+3592,Clothing,TV,23856
+3593,Electronics,Mobile,1397
+3594,Clothing,Washing Machine,37177
+3595,Electronics,Laptop,73655
+3596,Clothing,Shirt,33844
+3597,Appliances,Table,14486
+3598,Electronics,Table,72226
+3599,Clothing,Table,71373
+3600,Furniture,Washing Machine,1744
+3601,Appliances,Shirt,17073
+3602,Electronics,Washing Machine,12646
+3603,Clothing,Chair,29257
+3604,Furniture,Mobile,55701
+3605,Furniture,Laptop,23357
+3606,Furniture,TV,28142
+3607,Appliances,Table,44815
+3608,Appliances,Laptop,70666
+3609,Furniture,Chair,79167
+3610,Appliances,Table,45120
+3611,Clothing,Laptop,69730
+3612,Electronics,Shirt,55070
+3613,Electronics,Mobile,18516
+3614,Electronics,Mobile,1838
+3615,Appliances,Chair,50377
+3616,Clothing,Laptop,47413
+3617,Clothing,Chair,46362
+3618,Appliances,Chair,3085
+3619,Appliances,Chair,59601
+3620,Clothing,Washing Machine,28041
+3621,Clothing,Mobile,48318
+3622,Furniture,Washing Machine,14601
+3623,Electronics,TV,56848
+3624,Furniture,Washing Machine,18173
+3625,Clothing,Mobile,17365
+3626,Furniture,Chair,12428
+3627,Electronics,Laptop,25480
+3628,Appliances,Chair,63920
+3629,Furniture,Shirt,36969
+3630,Furniture,Chair,55406
+3631,Appliances,Shirt,37274
+3632,Appliances,Washing Machine,9408
+3633,Electronics,Laptop,67893
+3634,Clothing,Mobile,71289
+3635,Furniture,Table,25359
+3636,Electronics,Shirt,55706
+3637,Furniture,Mobile,43015
+3638,Electronics,Laptop,61384
+3639,Electronics,Mobile,68397
+3640,Appliances,Washing Machine,10661
+3641,Clothing,Laptop,9301
+3642,Furniture,Table,32917
+3643,Clothing,Shirt,59957
+3644,Electronics,Shirt,78568
+3645,Appliances,Table,27482
+3646,Clothing,Shirt,63284
+3647,Appliances,Laptop,625
+3648,Appliances,Mobile,25807
+3649,Furniture,Table,35598
+3650,Electronics,Shirt,45585
+3651,Furniture,TV,2121
+3652,Furniture,Laptop,58175
+3653,Clothing,Laptop,11507
+3654,Appliances,Shirt,63188
+3655,Furniture,Laptop,63260
+3656,Furniture,Chair,79340
+3657,Electronics,Mobile,76644
+3658,Clothing,Laptop,7601
+3659,Clothing,Laptop,7288
+3660,Appliances,Shirt,56739
+3661,Appliances,Chair,38458
+3662,Clothing,Shirt,65863
+3663,Clothing,Washing Machine,35597
+3664,Electronics,Chair,73370
+3665,Furniture,Laptop,53313
+3666,Electronics,Mobile,23716
+3667,Electronics,Chair,636
+3668,Clothing,Shirt,40114
+3669,Clothing,Laptop,12269
+3670,Furniture,TV,7929
+3671,Appliances,Shirt,20569
+3672,Clothing,Mobile,62044
+3673,Electronics,Chair,45854
+3674,Furniture,Table,48435
+3675,Appliances,Mobile,29268
+3676,Electronics,TV,23032
+3677,Electronics,Laptop,1899
+3678,Appliances,Mobile,69856
+3679,Electronics,Mobile,35827
+3680,Electronics,Laptop,28010
+3681,Furniture,Table,46485
+3682,Electronics,Mobile,41805
+3683,Electronics,Laptop,46379
+3684,Furniture,Shirt,62063
+3685,Furniture,Mobile,58313
+3686,Appliances,Washing Machine,52620
+3687,Appliances,Table,65648
+3688,Appliances,TV,72463
+3689,Furniture,Washing Machine,9705
+3690,Electronics,Mobile,61208
+3691,Electronics,Table,53820
+3692,Electronics,Shirt,77550
+3693,Electronics,Laptop,61939
+3694,Furniture,Washing Machine,5746
+3695,Clothing,Table,14615
+3696,Appliances,Shirt,42356
+3697,Clothing,Shirt,35537
+3698,Appliances,Table,23324
+3699,Appliances,Shirt,77994
+3700,Furniture,Mobile,41414
+3701,Appliances,TV,77800
+3702,Furniture,Shirt,28150
+3703,Clothing,Washing Machine,17787
+3704,Electronics,TV,14627
+3705,Clothing,Laptop,58538
+3706,Clothing,Chair,15426
+3707,Furniture,Mobile,39232
+3708,Furniture,Shirt,41628
+3709,Appliances,TV,66606
+3710,Electronics,Table,16021
+3711,Clothing,Washing Machine,45073
+3712,Clothing,Chair,26417
+3713,Furniture,TV,4665
+3714,Furniture,Table,40935
+3715,Furniture,Washing Machine,5464
+3716,Clothing,Washing Machine,68695
+3717,Furniture,Chair,9691
+3718,Appliances,Table,4691
+3719,Appliances,Chair,34057
+3720,Appliances,Laptop,42858
+3721,Electronics,Shirt,37716
+3722,Appliances,Mobile,30186
+3723,Furniture,Shirt,69641
+3724,Furniture,Mobile,27991
+3725,Clothing,Laptop,21573
+3726,Electronics,Table,65231
+3727,Electronics,Chair,50048
+3728,Furniture,Mobile,1989
+3729,Clothing,Laptop,8581
+3730,Appliances,Washing Machine,24125
+3731,Appliances,TV,48102
+3732,Clothing,Shirt,10733
+3733,Clothing,TV,77365
+3734,Furniture,Mobile,5521
+3735,Electronics,Mobile,25222
+3736,Clothing,Laptop,64749
+3737,Furniture,Chair,66723
+3738,Electronics,Mobile,39507
+3739,Appliances,Chair,46445
+3740,Clothing,TV,78968
+3741,Appliances,Laptop,45789
+3742,Furniture,Washing Machine,22406
+3743,Appliances,Mobile,41790
+3744,Furniture,Shirt,9882
+3745,Furniture,TV,69977
+3746,Electronics,Chair,57801
+3747,Furniture,Chair,21806
+3748,Furniture,Shirt,29920
+3749,Appliances,TV,55889
+3750,Electronics,TV,56145
+3751,Electronics,Table,50914
+3752,Electronics,Shirt,37577
+3753,Appliances,Chair,74334
+3754,Electronics,Shirt,30022
+3755,Appliances,TV,75522
+3756,Electronics,TV,40751
+3757,Furniture,TV,40470
+3758,Clothing,Chair,60438
+3759,Electronics,Laptop,9716
+3760,Appliances,Chair,23586
+3761,Clothing,Table,10674
+3762,Appliances,Washing Machine,79456
+3763,Furniture,Table,67333
+3764,Furniture,Shirt,73229
+3765,Appliances,TV,13445
+3766,Clothing,Washing Machine,62258
+3767,Clothing,Mobile,25628
+3768,Electronics,Washing Machine,75294
+3769,Furniture,Washing Machine,18885
+3770,Clothing,Shirt,77011
+3771,Furniture,Shirt,28441
+3772,Clothing,TV,6308
+3773,Clothing,TV,13776
+3774,Electronics,Table,60580
+3775,Appliances,Laptop,7068
+3776,Furniture,Laptop,48327
+3777,Furniture,Washing Machine,11951
+3778,Appliances,Table,1098
+3779,Electronics,Laptop,49963
+3780,Electronics,Laptop,45247
+3781,Furniture,Shirt,59313
+3782,Appliances,Table,69993
+3783,Electronics,Washing Machine,67215
+3784,Appliances,TV,9479
+3785,Clothing,Mobile,65338
+3786,Furniture,Table,50005
+3787,Electronics,TV,65273
+3788,Clothing,Table,75613
+3789,Appliances,Table,20387
+3790,Appliances,Washing Machine,61393
+3791,Furniture,Washing Machine,32779
+3792,Clothing,Shirt,55424
+3793,Electronics,TV,5738
+3794,Furniture,Table,35772
+3795,Clothing,Laptop,60924
+3796,Furniture,Mobile,22450
+3797,Clothing,TV,26874
+3798,Electronics,Chair,14809
+3799,Appliances,Table,55571
+3800,Appliances,Table,32815
+3801,Appliances,Washing Machine,32606
+3802,Electronics,Washing Machine,28710
+3803,Clothing,Chair,33534
+3804,Furniture,TV,45884
+3805,Appliances,Washing Machine,43389
+3806,Appliances,Washing Machine,72657
+3807,Electronics,TV,71596
+3808,Electronics,Laptop,63559
+3809,Clothing,Shirt,48924
+3810,Clothing,Mobile,19925
+3811,Clothing,Shirt,29236
+3812,Furniture,Laptop,78483
+3813,Clothing,Table,59483
+3814,Clothing,Laptop,54947
+3815,Furniture,TV,15984
+3816,Appliances,Chair,76350
+3817,Appliances,Shirt,33820
+3818,Electronics,Laptop,19436
+3819,Furniture,Shirt,71494
+3820,Clothing,Washing Machine,2600
+3821,Appliances,Chair,6743
+3822,Electronics,Chair,62768
+3823,Furniture,Table,36688
+3824,Furniture,Table,46614
+3825,Furniture,Washing Machine,18273
+3826,Clothing,Shirt,12244
+3827,Clothing,Shirt,72499
+3828,Clothing,Mobile,55934
+3829,Electronics,Shirt,14713
+3830,Furniture,Chair,14965
+3831,Electronics,Shirt,37312
+3832,Electronics,Shirt,15822
+3833,Electronics,Washing Machine,1307
+3834,Clothing,Table,74845
+3835,Furniture,Table,69521
+3836,Appliances,Mobile,49672
+3837,Clothing,Chair,47020
+3838,Clothing,Chair,6314
+3839,Appliances,Washing Machine,42311
+3840,Electronics,Mobile,33970
+3841,Electronics,Laptop,2855
+3842,Clothing,Washing Machine,45336
+3843,Clothing,Chair,48825
+3844,Clothing,Washing Machine,56253
+3845,Appliances,Shirt,5352
+3846,Clothing,Washing Machine,37884
+3847,Clothing,Washing Machine,57300
+3848,Furniture,Washing Machine,7278
+3849,Appliances,Chair,20067
+3850,Appliances,Mobile,50934
+3851,Furniture,Mobile,40321
+3852,Electronics,Table,29448
+3853,Appliances,TV,23143
+3854,Clothing,Table,12747
+3855,Clothing,Laptop,61448
+3856,Electronics,Mobile,14109
+3857,Furniture,Washing Machine,25939
+3858,Furniture,Shirt,20612
+3859,Furniture,Shirt,23579
+3860,Clothing,TV,7031
+3861,Furniture,Shirt,18762
+3862,Furniture,Table,78576
+3863,Clothing,Washing Machine,32295
+3864,Electronics,Laptop,57676
+3865,Clothing,Shirt,79799
+3866,Furniture,Shirt,48125
+3867,Electronics,Mobile,23179
+3868,Furniture,Chair,72086
+3869,Clothing,Shirt,43365
+3870,Clothing,Laptop,37185
+3871,Electronics,Chair,32752
+3872,Furniture,Mobile,49703
+3873,Furniture,Chair,35050
+3874,Electronics,Mobile,66970
+3875,Appliances,Washing Machine,48188
+3876,Clothing,Laptop,30869
+3877,Clothing,Shirt,70727
+3878,Furniture,Washing Machine,48438
+3879,Clothing,Mobile,61375
+3880,Electronics,Mobile,56922
+3881,Clothing,Washing Machine,48413
+3882,Electronics,TV,44763
+3883,Clothing,Washing Machine,64491
+3884,Appliances,Washing Machine,67708
+3885,Furniture,Laptop,20518
+3886,Appliances,Laptop,58983
+3887,Electronics,TV,14386
+3888,Furniture,Mobile,46975
+3889,Clothing,Table,20750
+3890,Clothing,Washing Machine,9831
+3891,Appliances,Chair,67045
+3892,Furniture,Chair,25404
+3893,Clothing,Shirt,41934
+3894,Electronics,TV,75023
+3895,Appliances,Shirt,41494
+3896,Clothing,Chair,60254
+3897,Electronics,TV,665
+3898,Electronics,Washing Machine,4179
+3899,Appliances,Table,27804
+3900,Appliances,TV,62774
+3901,Appliances,Shirt,31915
+3902,Electronics,Shirt,74614
+3903,Furniture,Table,3537
+3904,Furniture,TV,5588
+3905,Furniture,TV,2198
+3906,Furniture,Shirt,35331
+3907,Furniture,Laptop,1691
+3908,Furniture,Table,7675
+3909,Clothing,Chair,39060
+3910,Clothing,Shirt,71590
+3911,Appliances,Chair,62251
+3912,Furniture,Washing Machine,63705
+3913,Clothing,Laptop,39943
+3914,Electronics,TV,77351
+3915,Electronics,Shirt,49532
+3916,Furniture,Mobile,25396
+3917,Electronics,TV,45830
+3918,Clothing,Laptop,29624
+3919,Electronics,Mobile,43499
+3920,Furniture,TV,21854
+3921,Appliances,Laptop,59521
+3922,Appliances,Table,51392
+3923,Clothing,Laptop,17998
+3924,Clothing,Washing Machine,77206
+3925,Clothing,Mobile,55405
+3926,Clothing,Shirt,55189
+3927,Furniture,Shirt,56463
+3928,Appliances,Table,51094
+3929,Appliances,Table,69506
+3930,Furniture,Shirt,64246
+3931,Electronics,Laptop,56718
+3932,Appliances,Table,47607
+3933,Furniture,Shirt,67465
+3934,Electronics,Chair,59098
+3935,Clothing,Shirt,21770
+3936,Appliances,Chair,58826
+3937,Furniture,Chair,34176
+3938,Appliances,Laptop,38959
+3939,Appliances,Mobile,1130
+3940,Furniture,Laptop,16165
+3941,Clothing,Washing Machine,7659
+3942,Electronics,Table,8642
+3943,Furniture,Chair,1791
+3944,Electronics,Laptop,77437
+3945,Furniture,Shirt,73945
+3946,Furniture,Laptop,51407
+3947,Appliances,Table,76126
+3948,Electronics,Laptop,19113
+3949,Electronics,Chair,2311
+3950,Electronics,Shirt,43775
+3951,Appliances,Table,40182
+3952,Furniture,Mobile,1269
+3953,Appliances,Chair,66313
+3954,Furniture,Washing Machine,25878
+3955,Furniture,Shirt,69344
+3956,Furniture,Washing Machine,75495
+3957,Furniture,TV,48124
+3958,Clothing,TV,60746
+3959,Furniture,Table,79601
+3960,Appliances,Chair,29956
+3961,Electronics,TV,25729
+3962,Furniture,Chair,74471
+3963,Appliances,Chair,74158
+3964,Appliances,Shirt,49243
+3965,Appliances,Washing Machine,40471
+3966,Appliances,Table,71101
+3967,Appliances,Washing Machine,26675
+3968,Furniture,Shirt,42624
+3969,Electronics,TV,15509
+3970,Furniture,Laptop,33144
+3971,Furniture,TV,67988
+3972,Electronics,Mobile,37323
+3973,Clothing,Washing Machine,47202
+3974,Furniture,Table,49228
+3975,Electronics,Washing Machine,2565
+3976,Furniture,Laptop,76247
+3977,Electronics,Laptop,11661
+3978,Clothing,Laptop,37191
+3979,Appliances,Laptop,1883
+3980,Electronics,Mobile,49520
+3981,Furniture,Chair,79200
+3982,Furniture,TV,49673
+3983,Clothing,Laptop,72396
+3984,Clothing,Mobile,56648
+3985,Electronics,Washing Machine,65504
+3986,Appliances,Laptop,74428
+3987,Furniture,Shirt,14815
+3988,Appliances,Washing Machine,9980
+3989,Clothing,Washing Machine,37038
+3990,Clothing,Table,12052
+3991,Electronics,Mobile,2810
+3992,Clothing,Mobile,45972
+3993,Electronics,Laptop,15444
+3994,Electronics,Laptop,58798
+3995,Appliances,Laptop,43600
+3996,Appliances,Shirt,21748
+3997,Electronics,Mobile,55400
+3998,Electronics,Washing Machine,21842
+3999,Electronics,Washing Machine,47783
+4000,Clothing,Laptop,44827
+4001,Appliances,Washing Machine,48031
+4002,Clothing,Laptop,36634
+4003,Appliances,TV,41991
+4004,Clothing,Chair,1876
+4005,Appliances,Washing Machine,16758
+4006,Electronics,TV,75106
+4007,Appliances,Mobile,43117
+4008,Clothing,TV,55422
+4009,Furniture,Table,33293
+4010,Appliances,TV,12490
+4011,Clothing,TV,34841
+4012,Appliances,TV,16147
+4013,Clothing,Shirt,66232
+4014,Furniture,Mobile,70243
+4015,Appliances,Mobile,18562
+4016,Electronics,Table,10672
+4017,Clothing,Laptop,6494
+4018,Clothing,Washing Machine,10535
+4019,Furniture,Mobile,22474
+4020,Electronics,Washing Machine,29553
+4021,Furniture,Shirt,3718
+4022,Appliances,Table,13165
+4023,Furniture,TV,7748
+4024,Clothing,Table,62978
+4025,Appliances,Shirt,2501
+4026,Appliances,Washing Machine,49674
+4027,Electronics,Washing Machine,62275
+4028,Clothing,Shirt,59057
+4029,Furniture,Table,8647
+4030,Furniture,Laptop,19212
+4031,Appliances,Washing Machine,55955
+4032,Electronics,Shirt,56079
+4033,Electronics,Chair,51790
+4034,Clothing,TV,4735
+4035,Clothing,Shirt,77319
+4036,Clothing,Shirt,24390
+4037,Appliances,Chair,38797
+4038,Clothing,Washing Machine,63970
+4039,Electronics,Mobile,67672
+4040,Clothing,Table,17822
+4041,Electronics,Laptop,30397
+4042,Clothing,Chair,75151
+4043,Clothing,Chair,16704
+4044,Appliances,Mobile,21004
+4045,Electronics,Washing Machine,22886
+4046,Appliances,Mobile,22210
+4047,Electronics,Laptop,75653
+4048,Clothing,Washing Machine,58011
+4049,Appliances,Chair,67402
+4050,Clothing,Chair,24118
+4051,Clothing,Shirt,13822
+4052,Furniture,Table,63128
+4053,Electronics,Laptop,74367
+4054,Electronics,Shirt,64468
+4055,Electronics,Shirt,42745
+4056,Electronics,Chair,9197
+4057,Electronics,Mobile,66873
+4058,Appliances,Chair,50591
+4059,Electronics,Mobile,4808
+4060,Appliances,Mobile,1058
+4061,Furniture,TV,59927
+4062,Furniture,TV,65605
+4063,Appliances,Shirt,75295
+4064,Furniture,TV,15754
+4065,Appliances,Washing Machine,25482
+4066,Electronics,Washing Machine,69142
+4067,Appliances,Shirt,30512
+4068,Furniture,Chair,58564
+4069,Appliances,Chair,4761
+4070,Furniture,Mobile,56999
+4071,Clothing,Washing Machine,69621
+4072,Appliances,Shirt,35762
+4073,Clothing,Chair,10193
+4074,Furniture,Washing Machine,57172
+4075,Electronics,Laptop,78858
+4076,Appliances,Mobile,8721
+4077,Electronics,TV,60678
+4078,Electronics,Shirt,33946
+4079,Electronics,Washing Machine,25299
+4080,Furniture,Chair,14351
+4081,Furniture,Shirt,57276
+4082,Clothing,Shirt,6819
+4083,Clothing,Mobile,48211
+4084,Clothing,Table,72320
+4085,Electronics,Mobile,37449
+4086,Clothing,Laptop,36827
+4087,Appliances,Mobile,3966
+4088,Furniture,TV,62292
+4089,Clothing,TV,18331
+4090,Furniture,Washing Machine,73311
+4091,Electronics,Washing Machine,78502
+4092,Furniture,Chair,64963
+4093,Appliances,Chair,35217
+4094,Furniture,Mobile,48242
+4095,Furniture,TV,5009
+4096,Appliances,Mobile,50426
+4097,Appliances,Shirt,26166
+4098,Clothing,TV,50130
+4099,Furniture,Shirt,59005
+4100,Clothing,Mobile,69996
+4101,Clothing,Washing Machine,32857
+4102,Appliances,Washing Machine,18200
+4103,Furniture,Table,514
+4104,Appliances,Table,48359
+4105,Electronics,Table,49774
+4106,Furniture,Chair,67954
+4107,Electronics,Washing Machine,52695
+4108,Furniture,Mobile,10992
+4109,Clothing,Mobile,14143
+4110,Appliances,Table,59663
+4111,Electronics,Chair,16824
+4112,Furniture,Chair,30417
+4113,Clothing,Table,68803
+4114,Appliances,Mobile,27627
+4115,Appliances,Chair,45555
+4116,Electronics,TV,17442
+4117,Clothing,TV,11366
+4118,Furniture,Laptop,10635
+4119,Electronics,TV,15358
+4120,Furniture,Table,66624
+4121,Clothing,Mobile,34621
+4122,Appliances,Laptop,18473
+4123,Appliances,Washing Machine,57902
+4124,Appliances,Mobile,73861
+4125,Furniture,Shirt,36983
+4126,Furniture,Laptop,25283
+4127,Appliances,Washing Machine,19269
+4128,Furniture,Chair,61128
+4129,Furniture,Mobile,33577
+4130,Appliances,Mobile,23436
+4131,Appliances,Chair,67697
+4132,Furniture,Mobile,2685
+4133,Furniture,Table,35706
+4134,Clothing,Shirt,72561
+4135,Electronics,Laptop,10472
+4136,Furniture,Washing Machine,21684
+4137,Clothing,Washing Machine,35156
+4138,Clothing,Laptop,47090
+4139,Electronics,Table,64634
+4140,Clothing,Mobile,16354
+4141,Clothing,Chair,21441
+4142,Furniture,Chair,15897
+4143,Electronics,Shirt,10362
+4144,Electronics,Mobile,75853
+4145,Clothing,TV,20569
+4146,Clothing,Washing Machine,32758
+4147,Appliances,Laptop,46160
+4148,Furniture,Laptop,11775
+4149,Clothing,Washing Machine,43500
+4150,Appliances,Laptop,68254
+4151,Appliances,Washing Machine,73082
+4152,Furniture,Table,59373
+4153,Appliances,Mobile,32195
+4154,Clothing,Washing Machine,7180
+4155,Appliances,Table,59309
+4156,Appliances,Washing Machine,14260
+4157,Clothing,Table,37213
+4158,Appliances,Table,694
+4159,Electronics,Table,4751
+4160,Furniture,Shirt,21089
+4161,Clothing,Mobile,4030
+4162,Furniture,Shirt,67736
+4163,Clothing,Washing Machine,48956
+4164,Appliances,TV,76336
+4165,Furniture,Shirt,61907
+4166,Clothing,Washing Machine,4390
+4167,Electronics,Washing Machine,57618
+4168,Clothing,Table,5192
+4169,Appliances,Laptop,45543
+4170,Appliances,Laptop,53469
+4171,Appliances,Washing Machine,17870
+4172,Electronics,Laptop,74511
+4173,Furniture,TV,58606
+4174,Electronics,Shirt,69274
+4175,Furniture,Laptop,58562
+4176,Clothing,Laptop,9074
+4177,Electronics,Table,72977
+4178,Electronics,Shirt,6992
+4179,Clothing,Washing Machine,58634
+4180,Appliances,Shirt,59832
+4181,Appliances,TV,28834
+4182,Clothing,Shirt,20478
+4183,Appliances,TV,43579
+4184,Clothing,Shirt,70430
+4185,Electronics,Shirt,45424
+4186,Electronics,Washing Machine,17532
+4187,Furniture,TV,79308
+4188,Electronics,Chair,62401
+4189,Furniture,Chair,45842
+4190,Appliances,Laptop,25908
+4191,Clothing,Shirt,15505
+4192,Appliances,Washing Machine,41660
+4193,Clothing,Laptop,34779
+4194,Clothing,Table,27664
+4195,Electronics,Washing Machine,630
+4196,Furniture,TV,61674
+4197,Furniture,Table,12310
+4198,Appliances,Table,30133
+4199,Electronics,Washing Machine,46876
+4200,Furniture,Laptop,74341
+4201,Furniture,Chair,48068
+4202,Furniture,Laptop,52813
+4203,Appliances,Chair,60490
+4204,Electronics,Mobile,40980
+4205,Furniture,Chair,48921
+4206,Electronics,Washing Machine,53240
+4207,Furniture,Chair,68331
+4208,Appliances,Mobile,62502
+4209,Electronics,TV,43060
+4210,Furniture,TV,3767
+4211,Appliances,Chair,75437
+4212,Appliances,Laptop,74713
+4213,Appliances,Chair,66712
+4214,Furniture,Washing Machine,78458
+4215,Appliances,Washing Machine,42482
+4216,Clothing,Table,7982
+4217,Appliances,Laptop,38781
+4218,Clothing,Laptop,50452
+4219,Appliances,Chair,67905
+4220,Appliances,Chair,17815
+4221,Appliances,Washing Machine,63330
+4222,Furniture,Table,66841
+4223,Electronics,Mobile,63207
+4224,Furniture,Chair,10538
+4225,Furniture,Laptop,16273
+4226,Furniture,TV,57613
+4227,Electronics,Chair,45341
+4228,Electronics,Shirt,43938
+4229,Appliances,Table,32198
+4230,Electronics,Laptop,2115
+4231,Furniture,TV,40816
+4232,Clothing,TV,34765
+4233,Appliances,Table,2416
+4234,Clothing,Laptop,60677
+4235,Clothing,Chair,71932
+4236,Clothing,Table,14283
+4237,Electronics,Washing Machine,43106
+4238,Furniture,Laptop,41335
+4239,Appliances,Table,29482
+4240,Appliances,Table,58153
+4241,Appliances,Mobile,29071
+4242,Clothing,Mobile,36338
+4243,Furniture,TV,59291
+4244,Appliances,Chair,48279
+4245,Furniture,Washing Machine,64635
+4246,Electronics,Washing Machine,16049
+4247,Appliances,Table,37615
+4248,Electronics,Table,6092
+4249,Appliances,Shirt,46372
+4250,Clothing,TV,13005
+4251,Appliances,Table,5877
+4252,Appliances,Laptop,76946
+4253,Furniture,Chair,66111
+4254,Clothing,Chair,56152
+4255,Clothing,Mobile,63540
+4256,Electronics,TV,60847
+4257,Appliances,Table,76593
+4258,Appliances,Table,65711
+4259,Furniture,Laptop,75349
+4260,Appliances,Table,56442
+4261,Furniture,Table,64832
+4262,Clothing,Chair,39607
+4263,Appliances,Shirt,52690
+4264,Electronics,Table,54655
+4265,Furniture,TV,60885
+4266,Clothing,Laptop,46159
+4267,Furniture,Laptop,13350
+4268,Appliances,Washing Machine,41976
+4269,Clothing,Washing Machine,54051
+4270,Clothing,Mobile,48027
+4271,Electronics,Laptop,52566
+4272,Clothing,TV,15944
+4273,Appliances,Laptop,25371
+4274,Furniture,TV,2488
+4275,Clothing,TV,44929
+4276,Appliances,Chair,47357
+4277,Electronics,Washing Machine,70981
+4278,Furniture,TV,24281
+4279,Electronics,Shirt,61732
+4280,Electronics,Mobile,31211
+4281,Clothing,Chair,25043
+4282,Furniture,TV,78025
+4283,Clothing,Shirt,72102
+4284,Electronics,Shirt,51907
+4285,Appliances,Chair,41905
+4286,Furniture,Washing Machine,70545
+4287,Electronics,Chair,60714
+4288,Clothing,Washing Machine,40671
+4289,Electronics,Laptop,46621
+4290,Clothing,Laptop,67190
+4291,Appliances,Washing Machine,38066
+4292,Appliances,TV,29081
+4293,Clothing,Table,54503
+4294,Appliances,Table,23419
+4295,Appliances,Mobile,14896
+4296,Clothing,Table,60561
+4297,Clothing,Mobile,19749
+4298,Clothing,Shirt,5688
+4299,Electronics,Washing Machine,25170
+4300,Electronics,TV,43715
+4301,Electronics,Washing Machine,54141
+4302,Clothing,Washing Machine,39952
+4303,Furniture,Mobile,70865
+4304,Clothing,Chair,46045
+4305,Electronics,Mobile,58299
+4306,Furniture,TV,2517
+4307,Electronics,Shirt,17056
+4308,Appliances,TV,63468
+4309,Electronics,Shirt,74810
+4310,Furniture,Chair,19629
+4311,Appliances,Laptop,73432
+4312,Electronics,Laptop,62802
+4313,Clothing,Chair,70861
+4314,Furniture,Shirt,13169
+4315,Clothing,TV,65203
+4316,Clothing,Shirt,79299
+4317,Electronics,Chair,50100
+4318,Appliances,Shirt,66223
+4319,Furniture,Table,12039
+4320,Appliances,Chair,63468
+4321,Furniture,Chair,65333
+4322,Appliances,Washing Machine,15365
+4323,Furniture,Mobile,65949
+4324,Furniture,Chair,5053
+4325,Electronics,Washing Machine,3946
+4326,Appliances,Chair,63427
+4327,Electronics,Table,42552
+4328,Appliances,Chair,44656
+4329,Clothing,Chair,78025
+4330,Appliances,Washing Machine,71533
+4331,Electronics,Chair,11913
+4332,Furniture,Washing Machine,70642
+4333,Appliances,Shirt,73780
+4334,Furniture,Mobile,52719
+4335,Appliances,Washing Machine,16087
+4336,Electronics,TV,8612
+4337,Clothing,Shirt,29874
+4338,Clothing,Mobile,65664
+4339,Clothing,TV,70758
+4340,Furniture,Chair,49135
+4341,Electronics,Mobile,53358
+4342,Appliances,Laptop,78563
+4343,Electronics,TV,34917
+4344,Appliances,Laptop,52293
+4345,Clothing,Washing Machine,19657
+4346,Furniture,Table,53492
+4347,Clothing,Chair,14844
+4348,Furniture,Shirt,50107
+4349,Electronics,TV,40188
+4350,Electronics,Shirt,34629
+4351,Furniture,Laptop,2313
+4352,Electronics,Table,8152
+4353,Clothing,Washing Machine,68575
+4354,Electronics,Mobile,13302
+4355,Furniture,Chair,58858
+4356,Appliances,TV,69371
+4357,Electronics,Mobile,42952
+4358,Electronics,Chair,32197
+4359,Clothing,Laptop,47288
+4360,Furniture,Table,49017
+4361,Clothing,Washing Machine,22897
+4362,Appliances,Chair,77454
+4363,Appliances,Laptop,60105
+4364,Electronics,TV,40841
+4365,Electronics,Washing Machine,53209
+4366,Appliances,Chair,68651
+4367,Electronics,Shirt,31705
+4368,Appliances,Laptop,7198
+4369,Clothing,Washing Machine,46606
+4370,Clothing,Mobile,57700
+4371,Clothing,Shirt,49684
+4372,Clothing,Table,22130
+4373,Electronics,Table,68879
+4374,Electronics,TV,35665
+4375,Furniture,Shirt,7509
+4376,Appliances,Shirt,61536
+4377,Appliances,TV,3238
+4378,Electronics,Mobile,79027
+4379,Furniture,Table,56342
+4380,Clothing,Table,47865
+4381,Appliances,Chair,50144
+4382,Clothing,Laptop,58576
+4383,Electronics,Mobile,7795
+4384,Electronics,TV,57738
+4385,Furniture,Laptop,33537
+4386,Clothing,Table,52523
+4387,Appliances,Laptop,14402
+4388,Appliances,Washing Machine,54668
+4389,Electronics,Mobile,57786
+4390,Electronics,Mobile,62853
+4391,Clothing,Shirt,51213
+4392,Furniture,Shirt,17627
+4393,Clothing,Mobile,26448
+4394,Clothing,Chair,19163
+4395,Appliances,Laptop,52142
+4396,Appliances,Laptop,6202
+4397,Furniture,TV,74540
+4398,Appliances,Chair,25276
+4399,Furniture,Mobile,28415
+4400,Appliances,Chair,74131
+4401,Furniture,Chair,8828
+4402,Furniture,Table,27172
+4403,Electronics,Mobile,41028
+4404,Clothing,TV,50831
+4405,Clothing,Washing Machine,26096
+4406,Clothing,TV,51616
+4407,Appliances,Table,44322
+4408,Electronics,Mobile,31394
+4409,Furniture,Shirt,79608
+4410,Furniture,Mobile,29946
+4411,Furniture,Mobile,79686
+4412,Appliances,Laptop,41875
+4413,Clothing,Mobile,40875
+4414,Electronics,Mobile,79601
+4415,Furniture,Washing Machine,44958
+4416,Appliances,Mobile,27702
+4417,Furniture,Chair,51290
+4418,Furniture,Mobile,74790
+4419,Furniture,Mobile,19619
+4420,Furniture,TV,13030
+4421,Electronics,Mobile,10920
+4422,Furniture,Shirt,6342
+4423,Furniture,Laptop,38737
+4424,Electronics,Table,11995
+4425,Electronics,Laptop,58621
+4426,Furniture,Washing Machine,70737
+4427,Electronics,TV,8060
+4428,Clothing,TV,77554
+4429,Electronics,Washing Machine,66121
+4430,Clothing,Chair,53842
+4431,Electronics,Chair,74273
+4432,Electronics,Washing Machine,2583
+4433,Furniture,Table,44775
+4434,Appliances,TV,16872
+4435,Appliances,Table,75278
+4436,Furniture,Washing Machine,58434
+4437,Appliances,Mobile,46982
+4438,Clothing,Laptop,77950
+4439,Clothing,Laptop,25107
+4440,Electronics,Mobile,12423
+4441,Appliances,Table,66607
+4442,Furniture,Laptop,7735
+4443,Clothing,Laptop,74244
+4444,Appliances,Chair,16436
+4445,Furniture,Shirt,29356
+4446,Appliances,Table,11333
+4447,Electronics,Washing Machine,34346
+4448,Electronics,Washing Machine,48092
+4449,Electronics,Mobile,65191
+4450,Clothing,Shirt,13830
+4451,Appliances,Laptop,33398
+4452,Clothing,Washing Machine,19429
+4453,Clothing,Shirt,7952
+4454,Appliances,Mobile,38008
+4455,Appliances,Shirt,11827
+4456,Electronics,Chair,62418
+4457,Appliances,Table,30996
+4458,Clothing,Laptop,7981
+4459,Appliances,Shirt,42801
+4460,Clothing,Laptop,13259
+4461,Furniture,Mobile,45266
+4462,Electronics,Laptop,20499
+4463,Appliances,Table,20974
+4464,Clothing,Washing Machine,36124
+4465,Clothing,Mobile,6380
+4466,Furniture,Table,74881
+4467,Furniture,Laptop,54094
+4468,Furniture,Washing Machine,28617
+4469,Electronics,Table,5913
+4470,Clothing,Washing Machine,8156
+4471,Furniture,Washing Machine,53261
+4472,Clothing,Mobile,12837
+4473,Electronics,Shirt,1618
+4474,Furniture,Shirt,13006
+4475,Appliances,Laptop,54400
+4476,Clothing,Chair,55507
+4477,Electronics,Chair,33243
+4478,Electronics,Chair,35168
+4479,Appliances,Shirt,34350
+4480,Clothing,Table,78083
+4481,Furniture,Chair,20667
+4482,Electronics,Shirt,52293
+4483,Electronics,TV,26958
+4484,Clothing,TV,18684
+4485,Electronics,Laptop,44623
+4486,Electronics,Shirt,20233
+4487,Electronics,Chair,74025
+4488,Appliances,Shirt,71049
+4489,Electronics,Washing Machine,9700
+4490,Electronics,Shirt,58881
+4491,Appliances,TV,46517
+4492,Furniture,Washing Machine,50085
+4493,Electronics,Washing Machine,44244
+4494,Appliances,Shirt,29411
+4495,Appliances,Chair,56196
+4496,Furniture,Laptop,52962
+4497,Clothing,Laptop,53215
+4498,Electronics,Chair,29700
+4499,Electronics,Laptop,77308
+4500,Furniture,TV,17267
+4501,Appliances,Chair,58111
+4502,Clothing,Laptop,47213
+4503,Appliances,Mobile,78176
+4504,Appliances,Mobile,75573
+4505,Furniture,Laptop,45080
+4506,Furniture,Washing Machine,49448
+4507,Clothing,TV,32924
+4508,Appliances,Mobile,40257
+4509,Electronics,TV,15095
+4510,Electronics,Shirt,23931
+4511,Appliances,Table,70714
+4512,Electronics,TV,62468
+4513,Appliances,Chair,45449
+4514,Appliances,Table,40537
+4515,Clothing,Laptop,11981
+4516,Electronics,Laptop,22907
+4517,Clothing,Shirt,36635
+4518,Electronics,Washing Machine,44635
+4519,Furniture,Shirt,79480
+4520,Clothing,Mobile,73263
+4521,Electronics,TV,29294
+4522,Electronics,Mobile,42831
+4523,Electronics,TV,28784
+4524,Electronics,Table,65500
+4525,Appliances,Shirt,24729
+4526,Clothing,Mobile,28086
+4527,Electronics,Laptop,47635
+4528,Appliances,Washing Machine,12961
+4529,Clothing,Chair,35154
+4530,Appliances,Table,75744
+4531,Furniture,TV,8204
+4532,Clothing,Table,52531
+4533,Appliances,Chair,17044
+4534,Clothing,Laptop,77090
+4535,Electronics,Table,9016
+4536,Furniture,Mobile,50289
+4537,Furniture,Mobile,2542
+4538,Furniture,Mobile,61453
+4539,Appliances,Washing Machine,47154
+4540,Appliances,Chair,24493
+4541,Appliances,Laptop,49736
+4542,Furniture,Mobile,70820
+4543,Clothing,Mobile,65972
+4544,Clothing,Washing Machine,63278
+4545,Appliances,Mobile,30641
+4546,Clothing,TV,33207
+4547,Appliances,Washing Machine,39650
+4548,Clothing,TV,44578
+4549,Clothing,Chair,63241
+4550,Furniture,Table,34755
+4551,Clothing,Mobile,36704
+4552,Furniture,Mobile,17587
+4553,Electronics,Shirt,21153
+4554,Clothing,Chair,7598
+4555,Clothing,Table,31891
+4556,Furniture,Washing Machine,64853
+4557,Furniture,Table,33992
+4558,Furniture,Mobile,33358
+4559,Electronics,Chair,18653
+4560,Electronics,TV,59190
+4561,Electronics,Laptop,56222
+4562,Furniture,Chair,37472
+4563,Electronics,Washing Machine,70832
+4564,Clothing,Washing Machine,5280
+4565,Clothing,Mobile,9372
+4566,Furniture,Shirt,1791
+4567,Appliances,Chair,52337
+4568,Clothing,Laptop,10474
+4569,Electronics,Chair,27627
+4570,Appliances,Washing Machine,51971
+4571,Clothing,Shirt,40334
+4572,Clothing,Chair,74465
+4573,Clothing,Mobile,62346
+4574,Furniture,Washing Machine,49556
+4575,Appliances,Chair,49955
+4576,Electronics,Chair,51278
+4577,Clothing,Mobile,16587
+4578,Electronics,Mobile,30634
+4579,Furniture,Chair,34521
+4580,Electronics,Shirt,16526
+4581,Appliances,Laptop,60194
+4582,Appliances,Washing Machine,9618
+4583,Electronics,Chair,68034
+4584,Electronics,Mobile,10134
+4585,Furniture,Washing Machine,13707
+4586,Appliances,Mobile,48772
+4587,Clothing,Washing Machine,7796
+4588,Electronics,Chair,60679
+4589,Appliances,TV,40120
+4590,Furniture,TV,61619
+4591,Clothing,Shirt,66896
+4592,Appliances,Table,42738
+4593,Furniture,TV,63528
+4594,Clothing,Table,17364
+4595,Appliances,Washing Machine,47200
+4596,Furniture,Shirt,15257
+4597,Electronics,Shirt,25936
+4598,Electronics,Shirt,57951
+4599,Furniture,Mobile,71856
+4600,Clothing,Mobile,62931
+4601,Appliances,Mobile,16140
+4602,Clothing,Chair,59920
+4603,Appliances,Washing Machine,68198
+4604,Appliances,Chair,50198
+4605,Clothing,Table,11554
+4606,Electronics,Table,27052
+4607,Electronics,Mobile,23699
+4608,Appliances,Mobile,35954
+4609,Electronics,Washing Machine,53537
+4610,Electronics,Table,57367
+4611,Electronics,Washing Machine,51770
+4612,Clothing,Table,9085
+4613,Furniture,Laptop,26913
+4614,Furniture,Washing Machine,44116
+4615,Electronics,Laptop,5133
+4616,Electronics,Chair,46755
+4617,Clothing,Shirt,49827
+4618,Electronics,Table,38033
+4619,Appliances,Laptop,4819
+4620,Furniture,Chair,72373
+4621,Appliances,Washing Machine,74539
+4622,Clothing,Laptop,5905
+4623,Electronics,Laptop,32993
+4624,Clothing,Chair,71372
+4625,Clothing,Shirt,79764
+4626,Electronics,Laptop,26269
+4627,Appliances,Chair,33785
+4628,Clothing,TV,41675
+4629,Electronics,Table,3099
+4630,Furniture,Table,27819
+4631,Furniture,Table,21571
+4632,Electronics,Laptop,43268
+4633,Furniture,Laptop,34395
+4634,Clothing,Mobile,11247
+4635,Electronics,Mobile,19245
+4636,Electronics,Chair,27057
+4637,Clothing,Laptop,23997
+4638,Clothing,Chair,40233
+4639,Electronics,Washing Machine,14844
+4640,Furniture,Shirt,72998
+4641,Appliances,Laptop,25725
+4642,Furniture,TV,62500
+4643,Furniture,Washing Machine,8956
+4644,Appliances,Laptop,11937
+4645,Clothing,Table,52593
+4646,Furniture,Chair,61619
+4647,Electronics,TV,4310
+4648,Furniture,Mobile,35342
+4649,Clothing,Table,44615
+4650,Electronics,TV,53318
+4651,Clothing,Mobile,53029
+4652,Electronics,Laptop,11804
+4653,Clothing,Washing Machine,16215
+4654,Furniture,Washing Machine,31705
+4655,Clothing,TV,73256
+4656,Appliances,Shirt,9984
+4657,Furniture,Table,70925
+4658,Clothing,Mobile,26723
+4659,Furniture,TV,10317
+4660,Clothing,Chair,55851
+4661,Clothing,Chair,29000
+4662,Furniture,Shirt,8880
+4663,Electronics,Chair,69541
+4664,Electronics,Mobile,69256
+4665,Clothing,Washing Machine,54484
+4666,Appliances,Washing Machine,17587
+4667,Appliances,Table,16293
+4668,Clothing,Shirt,10101
+4669,Clothing,Mobile,66875
+4670,Furniture,Laptop,19449
+4671,Appliances,Shirt,66569
+4672,Furniture,Laptop,13260
+4673,Electronics,Chair,49313
+4674,Furniture,TV,46162
+4675,Clothing,TV,1841
+4676,Furniture,TV,60472
+4677,Furniture,Washing Machine,27692
+4678,Furniture,Washing Machine,4037
+4679,Clothing,Shirt,23913
+4680,Clothing,Mobile,33940
+4681,Appliances,Mobile,3579
+4682,Furniture,Table,34651
+4683,Electronics,Mobile,57451
+4684,Furniture,Table,56112
+4685,Electronics,Chair,31611
+4686,Appliances,Chair,35555
+4687,Furniture,Washing Machine,66664
+4688,Electronics,Shirt,7977
+4689,Furniture,Shirt,32118
+4690,Furniture,Shirt,64788
+4691,Appliances,Washing Machine,32978
+4692,Electronics,Washing Machine,25231
+4693,Electronics,Laptop,36112
+4694,Clothing,Table,43600
+4695,Electronics,TV,36528
+4696,Furniture,TV,69351
+4697,Appliances,Chair,4283
+4698,Clothing,Table,23754
+4699,Clothing,Laptop,59610
+4700,Furniture,Laptop,68034
+4701,Appliances,Chair,56524
+4702,Clothing,Chair,36324
+4703,Appliances,Washing Machine,76195
+4704,Electronics,Laptop,45203
+4705,Clothing,Washing Machine,79201
+4706,Clothing,Chair,59033
+4707,Appliances,TV,29224
+4708,Clothing,Laptop,49794
+4709,Electronics,Laptop,61805
+4710,Clothing,Mobile,26916
+4711,Furniture,Laptop,28858
+4712,Clothing,Washing Machine,40115
+4713,Furniture,Mobile,79494
+4714,Clothing,Shirt,57112
+4715,Clothing,Laptop,45687
+4716,Clothing,Mobile,23610
+4717,Appliances,Laptop,43392
+4718,Clothing,Table,20146
+4719,Clothing,TV,15082
+4720,Electronics,Shirt,44592
+4721,Electronics,Washing Machine,56215
+4722,Furniture,Washing Machine,21243
+4723,Appliances,Shirt,61710
+4724,Electronics,Mobile,22499
+4725,Electronics,Table,47501
+4726,Appliances,Mobile,67104
+4727,Furniture,Mobile,22941
+4728,Clothing,Chair,70401
+4729,Clothing,Mobile,18781
+4730,Clothing,Laptop,10208
+4731,Electronics,Chair,64571
+4732,Electronics,Chair,46119
+4733,Appliances,Shirt,18872
+4734,Appliances,Mobile,21672
+4735,Clothing,Chair,53542
+4736,Clothing,Washing Machine,75381
+4737,Clothing,TV,43043
+4738,Electronics,Chair,73124
+4739,Clothing,Chair,64686
+4740,Electronics,Shirt,76412
+4741,Clothing,Laptop,48218
+4742,Appliances,Washing Machine,66037
+4743,Appliances,Chair,70206
+4744,Electronics,Laptop,18689
+4745,Clothing,Washing Machine,11747
+4746,Clothing,Chair,72431
+4747,Appliances,Mobile,73506
+4748,Electronics,Chair,42389
+4749,Appliances,TV,11122
+4750,Electronics,Washing Machine,34650
+4751,Electronics,TV,48818
+4752,Appliances,Chair,21726
+4753,Furniture,TV,67347
+4754,Clothing,Washing Machine,19863
+4755,Electronics,Mobile,49212
+4756,Clothing,Chair,53555
+4757,Clothing,Washing Machine,18451
+4758,Clothing,Shirt,26058
+4759,Clothing,TV,77091
+4760,Furniture,Laptop,7463
+4761,Furniture,TV,13768
+4762,Clothing,Chair,75733
+4763,Appliances,TV,30188
+4764,Clothing,Shirt,42185
+4765,Electronics,TV,66104
+4766,Clothing,TV,53421
+4767,Furniture,Mobile,56079
+4768,Electronics,Laptop,55115
+4769,Electronics,TV,63125
+4770,Furniture,Chair,33704
+4771,Furniture,Washing Machine,19549
+4772,Electronics,Shirt,50459
+4773,Furniture,Table,55475
+4774,Furniture,TV,31079
+4775,Clothing,Laptop,8607
+4776,Electronics,Washing Machine,15162
+4777,Furniture,Laptop,24492
+4778,Furniture,Shirt,16230
+4779,Electronics,Chair,73026
+4780,Clothing,Mobile,41009
+4781,Furniture,TV,69552
+4782,Clothing,Mobile,62646
+4783,Clothing,TV,20656
+4784,Clothing,TV,28533
+4785,Appliances,Laptop,77501
+4786,Electronics,Table,36177
+4787,Appliances,Chair,10786
+4788,Electronics,Washing Machine,77554
+4789,Clothing,Chair,50273
+4790,Clothing,Table,45303
+4791,Clothing,Shirt,53304
+4792,Clothing,Shirt,24114
+4793,Clothing,Washing Machine,4422
+4794,Appliances,Table,79877
+4795,Clothing,Chair,67417
+4796,Clothing,Chair,18455
+4797,Clothing,Laptop,831
+4798,Appliances,TV,36939
+4799,Furniture,Shirt,23724
+4800,Electronics,Table,30955
+4801,Electronics,Mobile,23937
+4802,Furniture,Table,79221
+4803,Furniture,Table,15405
+4804,Appliances,Shirt,1896
+4805,Electronics,Washing Machine,40647
+4806,Furniture,TV,51031
+4807,Furniture,Washing Machine,40807
+4808,Appliances,Shirt,33994
+4809,Appliances,Laptop,7062
+4810,Clothing,Mobile,75541
+4811,Furniture,Shirt,35784
+4812,Appliances,Chair,37209
+4813,Electronics,Mobile,61051
+4814,Appliances,Mobile,53534
+4815,Electronics,Mobile,25842
+4816,Clothing,Shirt,1703
+4817,Furniture,Laptop,66849
+4818,Furniture,Laptop,78711
+4819,Appliances,Shirt,31793
+4820,Clothing,Mobile,60274
+4821,Furniture,Chair,64637
+4822,Appliances,Chair,43640
+4823,Appliances,Shirt,46213
+4824,Appliances,Chair,51116
+4825,Appliances,Laptop,75570
+4826,Electronics,Washing Machine,7756
+4827,Clothing,Shirt,7410
+4828,Electronics,Chair,52984
+4829,Furniture,Washing Machine,48093
+4830,Clothing,Mobile,44782
+4831,Appliances,Shirt,52311
+4832,Furniture,Chair,61190
+4833,Appliances,Mobile,49976
+4834,Furniture,Mobile,47252
+4835,Clothing,TV,3540
+4836,Clothing,Shirt,68322
+4837,Electronics,Table,50710
+4838,Clothing,Mobile,25390
+4839,Furniture,Mobile,51229
+4840,Clothing,TV,33906
+4841,Clothing,Laptop,39117
+4842,Clothing,Mobile,33624
+4843,Appliances,Chair,7753
+4844,Appliances,Shirt,48318
+4845,Clothing,Shirt,24100
+4846,Furniture,Laptop,39885
+4847,Clothing,Table,66332
+4848,Furniture,Table,56924
+4849,Clothing,Mobile,23588
+4850,Appliances,Washing Machine,25539
+4851,Furniture,Table,49632
+4852,Electronics,Table,12961
+4853,Appliances,TV,63283
+4854,Appliances,Table,20389
+4855,Clothing,Chair,31983
+4856,Electronics,Washing Machine,48542
+4857,Furniture,Shirt,65301
+4858,Electronics,Mobile,24921
+4859,Clothing,TV,26712
+4860,Appliances,TV,58550
+4861,Electronics,Shirt,68238
+4862,Furniture,TV,16890
+4863,Furniture,Mobile,49110
+4864,Appliances,Laptop,20078
+4865,Clothing,Chair,59658
+4866,Appliances,TV,15077
+4867,Electronics,Washing Machine,69783
+4868,Clothing,Laptop,62462
+4869,Furniture,Washing Machine,10490
+4870,Clothing,Shirt,79201
+4871,Clothing,Table,64274
+4872,Electronics,Washing Machine,66593
+4873,Appliances,TV,29497
+4874,Electronics,Laptop,18673
+4875,Furniture,Chair,15064
+4876,Appliances,TV,44513
+4877,Clothing,Shirt,52520
+4878,Electronics,Chair,30032
+4879,Clothing,Table,44065
+4880,Electronics,Mobile,16191
+4881,Furniture,Laptop,17038
+4882,Furniture,Mobile,39180
+4883,Electronics,Shirt,12768
+4884,Furniture,Shirt,48112
+4885,Clothing,Shirt,7679
+4886,Appliances,Table,687
+4887,Electronics,Washing Machine,18948
+4888,Clothing,Washing Machine,65957
+4889,Electronics,Table,26450
+4890,Appliances,Chair,73833
+4891,Furniture,Laptop,58739
+4892,Appliances,Table,29058
+4893,Appliances,Table,19746
+4894,Electronics,Laptop,72310
+4895,Appliances,TV,47981
+4896,Furniture,Chair,24965
+4897,Electronics,Chair,45949
+4898,Furniture,Laptop,18799
+4899,Appliances,Mobile,17871
+4900,Appliances,TV,44716
+4901,Furniture,Washing Machine,43766
+4902,Electronics,Laptop,49029
+4903,Appliances,Chair,24728
+4904,Clothing,TV,75581
+4905,Appliances,Mobile,11187
+4906,Appliances,Table,35976
+4907,Clothing,Table,13123
+4908,Electronics,Table,45974
+4909,Electronics,Washing Machine,29783
+4910,Appliances,TV,30208
+4911,Clothing,Shirt,68966
+4912,Electronics,Chair,43666
+4913,Clothing,Mobile,9464
+4914,Clothing,Chair,29855
+4915,Clothing,TV,17702
+4916,Clothing,Washing Machine,48983
+4917,Furniture,Washing Machine,17890
+4918,Appliances,TV,76219
+4919,Furniture,Laptop,48761
+4920,Clothing,TV,18980
+4921,Electronics,Shirt,70127
+4922,Electronics,Chair,65666
+4923,Furniture,Shirt,25243
+4924,Clothing,Table,78059
+4925,Clothing,Laptop,67934
+4926,Electronics,Shirt,19035
+4927,Appliances,Chair,14949
+4928,Furniture,Laptop,47025
+4929,Furniture,Laptop,56113
+4930,Appliances,TV,74769
+4931,Clothing,Mobile,64326
+4932,Electronics,Laptop,67468
+4933,Furniture,TV,56301
+4934,Furniture,Shirt,24650
+4935,Clothing,Washing Machine,34815
+4936,Appliances,Shirt,37628
+4937,Electronics,Table,42864
+4938,Clothing,Mobile,3480
+4939,Furniture,Laptop,7142
+4940,Electronics,Mobile,5602
+4941,Clothing,TV,65884
+4942,Furniture,Table,55761
+4943,Electronics,Table,41836
+4944,Clothing,Mobile,34351
+4945,Furniture,Chair,50423
+4946,Electronics,Table,62364
+4947,Electronics,Washing Machine,57271
+4948,Furniture,Washing Machine,2507
+4949,Electronics,Laptop,40190
+4950,Electronics,Chair,74195
+4951,Appliances,Chair,30430
+4952,Appliances,TV,75751
+4953,Appliances,Laptop,43312
+4954,Clothing,Table,17621
+4955,Clothing,Shirt,53091
+4956,Appliances,Mobile,61418
+4957,Electronics,Chair,54869
+4958,Furniture,Chair,76744
+4959,Clothing,Shirt,22577
+4960,Furniture,TV,59463
+4961,Appliances,Table,28683
+4962,Furniture,TV,19356
+4963,Furniture,Mobile,7596
+4964,Electronics,Washing Machine,79612
+4965,Electronics,Chair,7902
+4966,Furniture,TV,54395
+4967,Electronics,Shirt,6769
+4968,Appliances,Table,49453
+4969,Appliances,TV,33817
+4970,Furniture,Chair,69255
+4971,Clothing,Washing Machine,34798
+4972,Furniture,Shirt,46114
+4973,Clothing,Laptop,68162
+4974,Clothing,TV,72154
+4975,Clothing,Table,21519
+4976,Appliances,Shirt,70610
+4977,Furniture,Mobile,12719
+4978,Clothing,Shirt,11017
+4979,Furniture,Shirt,59611
+4980,Electronics,Laptop,57956
+4981,Electronics,TV,22694
+4982,Clothing,Mobile,24277
+4983,Appliances,Shirt,12848
+4984,Appliances,Washing Machine,29685
+4985,Clothing,Shirt,65100
+4986,Appliances,Mobile,61375
+4987,Appliances,Chair,3575
+4988,Clothing,Washing Machine,32742
+4989,Appliances,Shirt,3291
+4990,Electronics,Laptop,29810
+4991,Furniture,Shirt,51408
+4992,Clothing,Chair,49363
+4993,Appliances,TV,72334
+4994,Appliances,Chair,79889
+4995,Clothing,Washing Machine,72289
+4996,Electronics,Shirt,66799
+4997,Electronics,Mobile,79665
+4998,Electronics,TV,22196
+4999,Electronics,Mobile,56650
+5000,Furniture,Laptop,64420
